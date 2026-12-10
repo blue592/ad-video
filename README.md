@@ -1,4 +1,4 @@
-# 스토리보드_어디갈까
+# 스토리보드_어디갈까.pdf
 
 [33쪽 제출 PDF](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [최종 광고 MP4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) · [전체 원본 목록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/README.md) · [미디어 재생기 다운로드](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
 
