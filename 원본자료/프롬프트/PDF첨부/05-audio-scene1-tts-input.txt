@@ -1,0 +1,12 @@
+Scene
+A warm and friendly Korean travel planner commercial. A Korean homemaker in her early 30s, born and raised in Seoul, is casually talking to her close female friends while planning a trip.
+
+Sample Context
+Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, warm, relaxed mid-range female voice. The first line is a casual question with rising intonation. The second line is an excited and joyful exclamation. The third line is a warm and inviting brand message. Keep the same voice throughout. Leave one second of silence between lines. No music, sound effects, ambient noise, or echo. Speak only the Korean dialogue.
+
+Text
+우리 어디갈까?
+
+가자!
+
+어디갈까? 이제 함께 정해 봐.

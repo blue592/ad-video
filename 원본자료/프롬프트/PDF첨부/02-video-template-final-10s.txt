@@ -1,0 +1,8 @@
+Assemble the six-scene Korean ad for 어디갈까 from the existing picture and audio assets. The audience is friends who want to choose a destination and share one itinerary. Keep the four women, their positions, clothing and warm daylight consistent. Keep the central phone UI legible. Use Korean for every spoken line and on-screen label.
+0.000–1.453 s | A friend looks up from her work. Show 공주 in the search field and 추천 보기. Voice A: “우리 어디갈까?”
+1.453–2.906 s | Reveal the 공산성 recommendation card and 일정에 담기. Office worker B: “관광지 가자!”
+2.906–4.358 s | Select 1박 2일. Show Day 1 and Day 2, with 15:00 공산성 산책 and 17:00 숙소 입실. Workshop friend C: “1박 2일로 가자!”
+4.358–5.811 s | Add exactly one third row: 18:30 공주 맛집. Keep the first two rows. Teacher D: “맛집도 넣자!”
+5.811–7.264 s | Keep all three rows, show 일정 공유 followed by 친구들에게 공유했어요. The four friends say “가자!” together. Use the continuous character footage and the existing group voice.
+7.264–10.000 s | Cut to the four friends together at 공산성. Use the existing selfie. End on two lines: “어디갈까” / “어디갈까? 이제 함께 정해봐.” Group voice: “어디갈까? 이제 함께 정해 봐.”
+Use the original four recorded voices. Keep the existing effects and music, time each cue to the action and keep dialogue clear. Give the group lines a lively delivery. Preserve the final subtitle through the closing shot. Export 광고_어디갈까.mp4, exactly 10.000 s, 1920×1080, 30 fps, H.264 and stereo AAC.

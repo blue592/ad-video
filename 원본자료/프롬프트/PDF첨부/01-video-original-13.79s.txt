@@ -1,0 +1,708 @@
+[WHERE SHALL WE GO? — FINAL VIDEO REVISION AND GENERATION PROMPT]
+
+IMPORTANT LANGUAGE REQUIREMENT
+
+These production instructions are written in English.
+All spoken dialogue, narration, brand names, and interface text must remain in Korean exactly as specified.
+Do not translate the Korean dialogue into English or add English subtitles.
+
+
+1. BASIC INFORMATION
+
+Project: Mission 2 — 어디갈까
+Service name: 어디갈까
+Scenes: Scenes 1–6
+Asset: Revised advertisement with continuous character movement, four distinct voices, and synchronized interface sounds
+Purpose: Introduce a travel planning service for destination recommendations, collaborative itinerary planning, and sharing
+Production type: Revision of an existing edited draft
+
+Reference materials:
+- 어디갈까_편집초안.mp4
+- The existing 어디갈까 storyboard
+- Existing scene videos and original voice recordings
+- Scene 1: m02-028-scene-01-01.v02.png
+- Scene 2: m02-027-scene-02-01.v02.png
+- Scene 3: m02-029-scene-03-01.v02.png
+- Scene 4: m02-032-scene-04-01.v03.png
+- Scene 5: m02-031-scene-05-01.v03.png
+- Scene 6: m02-022-scene-06-01.v01.webp
+
+Preserve the existing draft’s total duration of approximately 13.79 seconds.
+Do not shorten it to the earlier 10-second concept.
+Do not delete dialogue, accelerate the entire video, or skip necessary movements to fit the duration.
+
+Revision priorities:
+1. Natural movement continuity for all four characters across scene boundaries.
+2. Four clearly distinguishable and consistent female voices.
+3. Accurate synchronization between taps, interface transitions, notifications, and their sounds.
+4. Preservation of the existing service concept, characters, and interface design.
+
+
+2. SERVICE IDENTITY
+
+Service name:
+“어디갈까”
+
+One-line description:
+A travel planner that helps friends discover destinations, plan itineraries, and share their plans.
+
+Target audience:
+People who find it difficult to choose destinations and coordinate travel plans with friends.
+
+Core message:
+Friends can easily and enjoyably plan a trip together, even while they are in different places.
+
+Campaign objective:
+Encourage viewers to start planning a trip with their friends.
+
+Exact Korean slogan:
+“어디갈까? 이제 함께 정해봐.”
+
+Tone:
+Natural, friendly conversation between close friends.
+An ordinary day gradually develops into the excitement of an upcoming trip.
+Use warm daylight and a bright, soft, photorealistic advertising style.
+
+Brand colors:
+Background: #FFFFFF
+Primary: #FFF3E8
+Accent: #F3C9A6
+Text: #626262
+Dividers: #DEDEDE
+
+
+3. SETTINGS AND TIMELINE
+
+Total duration:
+Approximately 13.79 seconds.
+
+Scene 1: 0.00–2.00 seconds
+Scene 2: 2.00–4.00 seconds
+Scene 3: 4.00–6.00 seconds
+Scene 4: 6.00–8.00 seconds
+Scene 5: 8.00–10.00 seconds
+Scene 6: 10.00–13.79 seconds
+
+Fine timing within each scene may be adjusted to accommodate natural speech.
+Preserve the total duration and scene order.
+
+Scenes 1–5:
+Show four separate locations simultaneously in a fixed 2×2 split screen:
+a home, an office, a pottery studio, and a classroom.
+
+The friends are in different places but are having the same conversation at the same time.
+Match the season, time of day, furniture, and props to the existing references.
+
+Scene 6:
+An outdoor travel location with Gongsanseong Fortress or a traditional Korean fortress wall in the background.
+The same four friends gather for a group selfie.
+
+
+4. CHARACTERS AND FIXED VOICE IDENTITIES
+
+All four characters are fictional Korean women in their early thirties and close friends.
+
+Preserve each character’s face, body proportions, skin texture, hairstyle, and accessories from the references.
+Use natural skin detail and restrained makeup.
+Keep each character’s age and identity consistent.
+
+CHARACTER A — TOP LEFT — HOMEMAKER
+
+Hair:
+Naturally tied-back hair.
+
+Clothing:
+Ivory knit sweater.
+
+Location:
+A sunlit home.
+
+Ongoing activity:
+Folding and arranging laundry.
+
+VOICE A:
+Warm, soft, medium-pitched female voice.
+Slightly breathy, with a gentle smile audible in the delivery.
+Relaxed and inviting, as if starting a conversation with close friends.
+Softly rising sentence endings.
+
+CHARACTER B — TOP RIGHT — OFFICE WORKER
+
+Hair:
+Neat bob haircut.
+
+Clothing:
+Light blue shirt.
+
+Location:
+An office desk with a computer.
+
+Ongoing activity:
+Working at the computer and typing.
+
+VOICE B:
+A clear, composed female voice in a lower register than A.
+Focused and less breathy.
+Precise consonants and short, lively sentence endings.
+Calm delivery with the excitement of finding a good destination.
+
+CHARACTER C — BOTTOM LEFT — CERAMIC ARTIST
+
+Hair:
+Loose updo.
+
+Clothing:
+Beige apron.
+
+Location:
+A pottery studio.
+
+Ongoing activity:
+Shaping wet clay on a pottery wheel.
+
+VOICE C:
+The lowest and warmest voice of the four.
+A lightly husky texture with rounded resonance.
+A relaxed breathing pattern, distinct from B’s crisp delivery.
+Casual, grounded, and comfortable when making a suggestion.
+
+CHARACTER D — BOTTOM RIGHT — TEACHER
+
+Hair:
+Shoulder-length wavy hair.
+
+Clothing:
+Light brown cardigan.
+
+Location:
+A classroom desk.
+
+Ongoing activity:
+Arranging teaching materials and papers.
+
+VOICE D:
+A relatively higher female voice with clear, bright resonance.
+Articulate, lively, and gently expressive.
+Less breathy and more focused than A.
+A caring, cheerful delivery when contributing an idea.
+
+MANDATORY VOICE REQUIREMENTS
+
+Use four independent source voices or four separate speaker identities.
+Do not create four characters by pitch-shifting a single voice.
+
+Differentiate:
+- Vocal timbre
+- Resonance
+- Breathiness
+- Articulation
+- Rhythm
+- Intonation
+
+All four voices must sound like adult Korean women speaking natural Korean.
+Keep the same voice assigned to each character throughout individual and group lines.
+
+When the four individual lines are played consecutively without the picture, the speakers must be clearly distinguishable.
+
+Keep each character’s voice on a separate audio track.
+
+
+5. EXPRESSIONS, GAZE, HAND MOVEMENT, AND SCENE DIRECTION
+
+GENERAL PERFORMANCE RULES
+
+In Scenes 1–4, only the active speaker looks toward her phone and speaks.
+The other three friends continue their own activities.
+
+Use this natural action sequence:
+Working → slowing or briefly pausing the activity → looking toward the phone
+→ speaking → a small reaction → returning to the activity.
+
+Do not reset a character’s posture when her line ends.
+Her return to work may continue into the next friend’s line.
+
+SCENE 1 — 0.00–2.00 SECONDS
+DESTINATION SEARCH
+
+Message:
+The friends begin planning a trip.
+
+Picture and movement:
+Start with all four women engaged in their individual activities.
+
+A gradually slows her laundry-folding movement and looks toward her phone.
+She smiles naturally and speaks.
+
+Exact dialogue — A:
+“우리 어디갈까?”
+
+Meanwhile:
+B continues typing.
+C continues shaping the clay.
+D continues aligning papers or teaching materials.
+
+Central interface:
+Show “여행지 찾기”.
+The search field contains “공주”.
+The button reads “추천 보기”.
+
+Interaction and sound:
+A very soft digital tap when the search field becomes active.
+Use a brief typing sound only if a visible typing change occurs.
+Play one soft digital tap precisely when “추천 보기” is pressed.
+Show a brief pressed-button state.
+Then transition to the recommendation screen with a short, quiet swish.
+
+Connection to Scene 2:
+A begins returning her gaze toward the laundry.
+Continue this same return movement into Scene 2.
+B begins preparing to shift her gaze from work toward her phone.
+
+SCENE 2 — 2.00–4.00 SECONDS
+SELECTING A RECOMMENDED DESTINATION
+
+Message:
+A recommended destination becomes a shared suggestion.
+
+Picture and movement:
+B naturally stops typing and looks toward her phone.
+Her eyes brighten slightly as she discovers the destination.
+
+Exact dialogue — B:
+“공산성 어때?”
+
+A continues the laundry movement started in the previous scene.
+C’s pottery wheel keeps rotating in the same direction at a consistent speed.
+D continues handling the same paper or teaching material.
+
+Central interface:
+Show “공주 추천 여행지”.
+Display the existing Gongsanseong image and the name “공산성”.
+The button reads “일정에 담기”.
+
+Interaction and sound:
+A small digital tap when the destination card is selected.
+Another brief tap when “일정에 담기” is pressed.
+A subtle confirmation chime when the selection check appears.
+A short, quiet swish accompanies the transition into the itinerary view.
+
+Connection to Scene 3:
+B returns her gaze toward her work.
+Her hand begins moving back toward the keyboard and continues that movement in Scene 3.
+C begins preparing to look toward her mounted phone without resetting her posture.
+
+SCENE 3 — 4.00–6.00 SECONDS
+SETTING THE TRIP DURATION
+
+Message:
+The friends agree on the length of the trip.
+
+Picture and movement:
+C gently reduces the pressure and movement of her hands on the clay.
+Preserve her torso and hand positions while she looks toward the mounted phone.
+
+Exact dialogue — C:
+“1박 2일로 가자!”
+
+Her clay-covered hands must not suddenly become clean.
+The mounted phone must not suddenly appear in her hand.
+
+After speaking, she returns her gaze toward the clay and resumes shaping it.
+
+A continues folding laundry.
+B continues working.
+D continues arranging teaching materials.
+
+Central interface:
+Show the selected duration “1박 2일”.
+Display “Day 1” and “Day 2”.
+Retain the previously selected Gongsanseong destination.
+Show itinerary entries for “공산성 산책” and “숙소 입실”.
+
+Interaction and sound:
+One soft digital tap when the duration option is selected.
+A short swish as the itinerary area opens or updates.
+Do not add repeated click sounds simply because multiple itinerary elements appear.
+
+Connection to Scene 4:
+Continue C’s movement of repositioning her hands on the clay into Scene 4.
+Maintain the wheel’s rotation and the clay’s shape across the cut.
+D begins setting down the paper she is holding and prepares to look toward her phone.
+
+SCENE 4 — 6.00–8.00 SECONDS
+ADDING A RESTAURANT
+
+Message:
+The friends complete the itinerary together.
+
+Picture and movement:
+D briefly pauses arranging her teaching materials.
+She looks toward her phone with a warm expression, contributing an idea.
+
+Exact dialogue — D:
+“맛집도 넣자!”
+
+The other three friends continue their activities.
+C continues working from the exact position established at the end of Scene 3.
+
+Central interface:
+Retain the existing Gongsanseong walk and accommodation check-in.
+Add a new itinerary card underneath:
+“18:30 공주 맛집”
+
+Display an orange completion check.
+
+Interaction and sound:
+A short digital tap when the restaurant-add control is pressed.
+A light sliding sound as the new card settles into place.
+A very subtle chime when the completion check appears.
+
+Connection to Scene 5:
+D begins returning to her teaching materials.
+Keep the same completed itinerary, in the same order, in Scene 5.
+The friends have not started celebrating yet.
+
+SCENE 5 — 8.00–10.00 SECONDS
+SHARING THE PLAN
+
+Message:
+The completed plan is shared, and the friends agree to go.
+
+Picture and movement:
+Show the Gongsanseong image and the completed one-night, two-day itinerary.
+Press “일정 공유”.
+Display the successful sharing state.
+
+Only after the sharing notification arrives do all four friends look toward their phones.
+Allow a brief moment for them to register the notification.
+Then they smile and speak together.
+
+Exact group dialogue — A + B + C + D:
+“가자!”
+
+Individual reactions:
+A naturally pauses her laundry movement and smiles brightly.
+B makes a small fist gesture or nods with excitement.
+C smiles while keeping her hands in a realistic position relative to the pottery work.
+D sets down her materials and reacts with anticipation.
+
+Avoid identical, mechanically synchronized body movements.
+Their spoken line begins together, while their expressions and small gestures have natural differences.
+
+Interaction and sound:
+A digital tap exactly when “일정 공유” is pressed.
+A short, bright two-note notification when sharing completes.
+The four-person “가자!” follows the notification.
+
+Combine the four independently assigned voices.
+Do not duplicate one recording or use echo to simulate multiple speakers.
+Prevent a sudden loudness jump or distortion during the group line.
+
+Start bright, upbeat ending music immediately after “가자!” finishes.
+
+Connection to Scene 6:
+Connect the fortress composition and warm colors in the central destination photo to the outdoor selfie scene.
+Keep the transition brief and coherent.
+Do not shorten the total runtime through transition overlap.
+
+SCENE 6 — 10.00–13.79 SECONDS
+TRAVEL SELFIE AND BRAND ENDING
+
+Message:
+Planning together leads to enjoying the trip together.
+
+Picture and movement:
+Transition from the split screen to a full-screen outdoor scene.
+
+Show the same four friends in travel clothing near Gongsanseong or a traditional fortress wall.
+Preserve their facial identities and hairstyles.
+
+Follow the character arrangement and camera direction of the existing selfie reference.
+
+As one friend positions the phone, the others naturally gather closer.
+They bring their shoulders together and look toward the phone camera.
+Use individual small smiles, head tilts, or subtle V-sign gestures.
+
+Maintain continuous arm and body movement.
+Do not let faces, shoulders, or limbs merge.
+Do not abruptly reposition the phone-holding arm.
+
+Exact group narration — A + B + C + D:
+“어디갈까? 이제 함께 정해 봐.”
+
+Use the same four voices established earlier.
+Keep the feeling of friends speaking together while preserving clear pronunciation.
+
+Exact on-screen text:
+Brand: “어디갈까”
+Slogan: “어디갈까? 이제 함께 정해봐.”
+
+Display the brand and slogan clearly and steadily for approximately the final 3.5 seconds.
+Place them in available space without covering faces.
+
+Sound:
+Soft outdoor wind and natural laughter.
+One brief, realistic shutter click at the moment the selfie is taken.
+Place the shutter sound so it does not mask an important syllable of the narration.
+
+Keep the music below the narration.
+Finish the music smoothly.
+Maintain natural smiles, breathing, and small movements through the last frame.
+
+
+6. CAMERA AND COMPOSITION
+
+SCENES 1–5
+
+Use a fixed, front-facing, eye-level camera.
+Preserve the medium framing, perspective, subject scale, and camera distance of the references.
+
+Do not introduce abrupt zooms, pans, tilts, or new camera angles.
+
+Fixed split-screen positions:
+A: Top left
+B: Top right
+C: Bottom left
+D: Bottom right
+
+Keep the divider positions and quadrant sizes consistent.
+
+Focus and depth:
+Faces, hands, and primary activities must remain readable.
+Use natural background separation while keeping each professional setting identifiable.
+Do not abruptly change focus or background blur between scenes.
+
+Central interface:
+Preserve the reference position and scale.
+Do not cover faces or important hand movements.
+Keep the outer phone frame stable.
+Change only the internal interface content.
+
+SCENE 6
+
+Use the natural selfie composition of the existing reference.
+Allow only subtle camera movement motivated by the phone-holding arm.
+Reserve clear space for the brand and slogan.
+
+
+7. LIGHTING AND COLOR
+
+SCENES 1–5
+
+Match the direction of the soft daylight in the references.
+Use warm, bright, gently desaturated colors.
+
+Preserve realistic textures:
+Skin, fabric, wet clay, paper, and furniture.
+
+Use soft shadows and moderate contrast.
+
+Across scene boundaries:
+Maintain facial exposure, skin tone, and white balance.
+Keep the interface whites and pale orange colors consistent.
+
+SCENE 6
+
+Use warm outdoor daylight.
+Match the overall color treatment to the earlier scenes.
+Avoid an excessive yellow cast or overexposed skin.
+
+
+8. INTERFACE, TEXT, AND INTERACTION SOUNDS
+
+INTERFACE SEQUENCE
+
+Search for 공주
+→ Recommend 공산성
+→ Add it to the itinerary
+→ Set 1박 2일
+→ Add a restaurant
+→ Share the itinerary
+
+Previously added information must remain present in subsequent screens.
+Do not invent additional destinations, prices, reviews, buttons, or text.
+
+TOUCH FEEDBACK
+
+Show a pressed-button state or a small touch response when an interaction occurs.
+Synchronize the tap sound with the visible button press.
+Synchronize transition sounds with the start of interface movement.
+
+Keep tap sounds distinct from transition sounds.
+
+SOUND CHARACTER
+
+Touch:
+A short, soft digital tap.
+
+Screen transition:
+A brief, low-volume swish.
+
+Selection confirmation:
+A delicate chime.
+
+Sharing confirmation:
+A short, bright two-note notification.
+
+Selfie capture:
+One natural camera shutter click.
+
+Use transition sounds for interface movement without an actual tap.
+Do not insert repeated click sounds when no click occurs.
+Avoid loud game-like effects or exaggerated notifications.
+
+The central interface is an enlarged representation of the service.
+Do not stretch a character’s arm out of her quadrant to reach the central display.
+
+If a touching hand is not visible in the original composition, communicate the interaction through the button’s pressed state.
+Do not add unnecessary hands or fingers.
+
+KOREAN TEXT
+
+Preserve all Korean text accurately.
+Do not let letters warp, melt, or transform into unrelated characters during transitions.
+
+If necessary, create the character footage and the interface/text as separate elements and composite them.
+
+
+9. MOVEMENT CONTINUITY AND SCENE CONSISTENCY
+
+The four women in Scenes 1–5 are continuously active within one shared timeline.
+Do not generate each scene as a separate reset to a starting pose.
+
+Whenever possible, use continuous base footage for the four characters.
+If separate scene generation is necessary, use the preceding scene’s final frame as the starting reference for the next scene.
+
+Carry these states across scene boundaries:
+- Face and torso position
+- Head direction and gaze movement
+- Hand and finger position
+- Phone position and tilt
+- Laundry arrangement and folding progress
+- The hand returning to the keyboard
+- Pottery wheel rotation and clay shape
+- Teaching material and paper positions
+- Expression and breathing
+
+Examples:
+If A starts folding an item at the end of Scene 1, she completes that same fold in Scene 2.
+If B moves her hand toward the keyboard at the end of Scene 2, the hand arrives naturally in Scene 3.
+If C looks back toward the clay at the end of Scene 3, Scene 4 continues from that posture.
+If D sets down a paper at the end of Scene 4, its position remains consistent in Scene 5.
+
+Generate additional movement handles if needed for clean connections.
+After editing, preserve the public-facing runtime of approximately 13.79 seconds.
+
+When two shots have substantially different poses, generate the missing connecting movement.
+Do not conceal discontinuities with prolonged double exposures or excessive interpolation.
+
+Maintain matching sound continuity:
+When a speaker pauses her physical task, its corresponding sound decreases naturally.
+The activity sounds of the other three spaces continue.
+
+
+10. OUTPUT AND AUDIO REQUIREMENTS
+
+VIDEO
+
+Aspect ratio: 16:9 landscape
+Final resolution: 1920×1080 pixels
+Frame rate: 30fps
+Format: MP4
+Total duration: Approximately 13.79 seconds
+Deliverable: One completed revised advertisement
+Planned filename:
+광고_어디갈까_수정본.v01.mp4
+
+Preserve the existing source files.
+
+For newly generated scene assets, check the latest generation number before naming them.
+Use:
+m02-NNN-scene-SS-AA.vVV.ext
+
+AUDIO
+
+Keep separate tracks for:
+- Character A
+- Character B
+- Character C
+- Character D
+- Everyday ambience
+- Interface effects
+- Music
+
+Dialogue must be the clearest element.
+Keep ambience and interface sounds below the dialogue.
+
+Scenes 1–4:
+Use everyday activity sounds as the primary background.
+
+Scene 5:
+Start the ending music immediately after “가자!” finishes.
+
+Scene 6:
+Keep music below the group narration.
+
+Do not mix all four environments at equally prominent levels.
+Avoid abrupt loudness changes, clipped word endings, and distortion.
+
+If minor speech timing adjustment is required, preserve natural articulation and vocal character.
+
+
+11. EXCLUSIONS AND QUALITY CHECKS
+
+EXCLUDE
+
+Shortening the total duration.
+Deleting dialogue or excessive playback acceleration.
+Reusing one voice for multiple characters.
+Duplicating one recording to create group speech.
+Speaking mouth movements on silent characters.
+Changing faces, hairstyles, clothing, or quadrant positions.
+Teleporting hands, phones, or props.
+Resetting the pottery wheel or everyday actions.
+Incorrect fingers or body proportions.
+Merging faces or deforming props.
+Shaking or tilting the central interface.
+Distorted Korean text or invented interface copy.
+Additional characters or external brand logos.
+Imitation of real people’s faces or voices.
+
+QUALITY CHECKS
+
+1. Does the total duration remain approximately 13.79 seconds?
+2. Can the four individual speakers be distinguished without seeing the picture?
+3. Does each character keep the same voice in individual and group lines?
+4. Does each spoken line match the correct character’s mouth movement?
+5. Do taps align with button presses and swishes with interface movement?
+6. Do hands, gaze, and ongoing activities continue across scene boundaries?
+7. Do the friends react together only after sharing is confirmed?
+8. Does interface information accumulate correctly from search through sharing?
+9. Are the final brand name and slogan clearly readable?
+
+
+12. FINAL PRODUCTION REQUEST
+
+Using the attached edited draft, existing storyboard, and character/interface references, create the revised 어디갈까 advertisement described above.
+
+Preserve the total duration of approximately 13.79 seconds.
+
+Make all four characters’ everyday movements continue naturally within one timeline.
+
+Assign four clearly distinguishable, independent voices and keep them consistent throughout the advertisement.
+
+Precisely synchronize the picture and sound for:
+Phone taps, screen transitions, selection confirmations, the sharing notification, and the selfie shutter.
+
+Preserve the existing story sequence and visual design.
+Regenerate only the footage and audio needed to resolve the identified problems.
+
+If one tool cannot handle the complete production reliably, create the footage, voices, interface, and sound effects separately, then composite and mix them.
+
+After completion, verify the actual runtime and resolution.
+
+Report:
+- Which shots were newly generated
+- Which voices were replaced
+- Which transitions were repaired through editing
+- Any remaining items that could not be verified
