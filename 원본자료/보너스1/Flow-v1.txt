@@ -1,0 +1,138 @@
+Create a highly realistic cinematic selfie-style video for the final scene of a Korean travel planning web service advertisement called “어디갈까”.
+
+REFERENCE IMAGE:
+Use the uploaded reference image as the visual identity reference. Preserve the exact same four Korean female friends, their facial identities, hairstyles, clothing, body proportions, positions, and the historic stone fortress walls of Gongsanseong Fortress in Gongju, South Korea.
+
+VIDEO FORMAT:
+- Landscape 16:9
+- Full HD 1920×1080
+- Realistic live-action footage
+- Natural smartphone front-facing camera perspective
+- Warm afternoon sunlight
+- Soft natural colors
+- Subtle handheld camera movement
+- The main action and dialogue must be completed within the first 2.736 seconds.
+
+CHARACTER ACTION:
+All four friends are standing closely together, taking a joyful group selfie after arriving at their travel destination.
+
+The friend wearing an ivory knit sweater on the left is holding the smartphone camera.
+
+All four friends must look directly at the same selfie camera lens.
+
+All four faces and mouths must remain clearly visible throughout the speaking sequence.
+
+All four friends speak the exact same Korean sentence together, in unison, with synchronized natural lip movements.
+
+Each character must physically articulate every word of the dialogue with realistic Korean pronunciation, visible lip movements, subtle jaw movement, cheek movement, and natural facial expressions.
+
+DIALOGUE — SPOKEN IN KOREAN ONLY:
+
+All four women simultaneously say:
+
+“어디갈까? 이제 함께 정해 봐!”
+
+The dialogue must be audible, clear, cheerful, warm, friendly, and naturally spoken by four young Korean women.
+
+Their voices should have slightly different individual vocal tones while maintaining synchronized timing.
+
+The dialogue must originate directly from the mouths of the four visible characters.
+
+TIMELINE:
+
+0.00–0.16 seconds:
+The four friends lean naturally toward the selfie camera.
+They look into the lens with excited smiles.
+The historic stone fortress wall remains visible behind them.
+
+0.16–0.96 seconds:
+All four friends simultaneously say:
+“어디갈까?”
+
+Their eyebrows lift slightly.
+Their lips clearly articulate each Korean syllable:
+어 – 디 – 갈 – 까?
+
+Use a playful, curious, rising question intonation.
+
+0.96–1.15 seconds:
+A very short natural pause.
+Their mouths briefly relax into soft smiles.
+Maintain direct eye contact with the camera.
+
+1.15–2.52 seconds:
+All four friends simultaneously say:
+“이제 함께 정해 봐!”
+
+Use a warm, inviting, cheerful tone, as if encouraging the viewer to plan a trip together.
+
+Synchronize every character's lips precisely with the Korean speech.
+
+Pay special attention to Korean phonetic articulation:
+
+“이제” — naturally relaxed lips with subtle jaw movement.
+
+“함께” — both lips must briefly close completely for the final consonant “ㅁ” in “함”, then naturally reopen for “께”.
+
+“정해” — smooth, clearly articulated mouth movements with natural facial muscle motion.
+
+“봐” — both lips briefly come together for the initial “ㅂ” sound, then naturally open into the rounded-to-open vowel “ㅘ”.
+
+The final syllable “봐” must be pronounced clearly and distinctly.
+
+2.52–2.736 seconds:
+All four friends finish speaking together and transition into bright, genuine smiles.
+
+One friend gently tilts her head.
+One friend makes a small V-sign.
+Another friend leans slightly closer.
+The friend holding the camera smiles brightly.
+
+A subtle smartphone camera shutter sound occurs after the dialogue ends.
+
+If the generated video is longer than 2.736 seconds, continue holding the natural group selfie pose with gentle breathing, subtle blinking, and soft hair movement. All spoken dialogue must already be completed.
+
+NATURAL MOVEMENT:
+- Gentle breeze moving individual strands of hair.
+- Slightly different blinking patterns.
+- Subtle independent head movements.
+- Natural breathing and shoulder movement.
+- Realistic facial muscle animation.
+- Consistent eye contact with the selfie camera.
+- Friendly and genuine expressions.
+- Synchronized dialogue with individually natural expressions.
+
+AUDIO:
+Generate synchronized native Korean speech.
+Four distinct female voices speaking together.
+Clear pronunciation and realistic vocal blending.
+Natural outdoor ambience at very low volume.
+One subtle camera shutter sound after speaking.
+Keep the dialogue dominant and clearly audible.
+
+STRICT REQUIREMENTS:
+- Exactly four people.
+- All four people must visibly speak.
+- All four people must speak the same sentence simultaneously.
+- Accurate audio-to-lip synchronization for every character.
+- Preserve the original facial identities.
+- Preserve the original clothing and background.
+- Keep all four mouths unobstructed.
+- Maintain realistic human anatomy.
+- No additional dialogue.
+- No English speech.
+- No off-screen narration.
+- No single-person speech.
+- No silent characters during the dialogue.
+- No frozen smiling mouths while speaking.
+- No exaggerated or mechanical mouth movements.
+- No facial distortion, morphing, or identity swapping.
+- No additional people.
+- No background music.
+- No subtitles.
+- No on-screen text.
+- No logos.
+- No camera cuts.
+- No sudden zooms.
+
+The final result should feel like four real close friends happily recording a spontaneous selfie video together at their travel destination, directly inviting the viewer to plan their next trip with them.

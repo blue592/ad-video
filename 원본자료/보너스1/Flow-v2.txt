@@ -1,0 +1,163 @@
+Create a realistic 3-second live-action group selfie video using the uploaded reference image.
+
+HIGHEST PRIORITY:
+Perfectly intelligible native Korean pronunciation, complete dialogue, audible synchronized speech, and accurate lip synchronization for ALL FOUR women.
+
+Preserve the four women’s identities, facial features, hairstyles, clothing, warm sunlight, natural atmosphere, and the historic stone fortress walls of Gongsanseong in Gongju, South Korea.
+
+EXACT SPOKEN KOREAN DIALOGUE:
+
+All four women look directly into the smartphone camera and simultaneously say in Korean:
+
+“어디 갈까? 이제 함께 정해 봐!”
+
+Speak this exact sentence once, completely and clearly.
+
+The phrase “어디 갈까?” is the most important part of the advertisement because it represents the brand name.
+
+Every syllable must be clearly audible.
+
+KOREAN PRONUNCIATION GUIDE:
+
+First phrase:
+어 / 디 / 갈 / 까
+
+Four clearly articulated Korean syllables.
+Pronunciation: eo-di gal-kka.
+
+The first two syllables “어디” must naturally continue into the final two syllables “갈까”.
+
+Clearly pronounce the audible final consonant ㄹ in “갈” and the strong double consonant ㄲ in “까”.
+
+Finish the question with a clear open vowel sound “아” and a naturally rising question intonation.
+
+Do not shorten, omit, merge, or replace any syllables.
+Do not close the lips after “디”.
+Do not pronounce the first phrase as “어딤”.
+Do not omit “갈까”.
+
+Second phrase:
+이 / 제 / 함 / 께 / 정 / 해 / 봐
+
+Seven clearly articulated Korean syllables.
+Pronunciation: i-je ham-kke jeong-hae bwa.
+
+All eleven Korean syllables must be spoken naturally and completely.
+
+The pronunciation guide is for articulation only.
+Speak only the exact Korean dialogue.
+Do not read the pronunciation instructions aloud.
+
+PRECISE TIMELINE:
+
+0.00–0.15 seconds:
+All four friends are already together in the selfie composition.
+They look directly into the same camera lens.
+Their faces are clearly visible and ready to speak.
+
+0.15–1.15 seconds:
+All four women simultaneously and clearly ask:
+“어디 갈까?”
+
+0.15–0.38: 어
+0.38–0.60: 디
+0.60–0.87: 갈
+0.87–1.15: 까
+
+Clearly articulate all four syllables as one continuous, natural Korean question.
+
+Their eyebrows lift slightly with a playful and curious expression.
+
+1.15–1.30 seconds:
+A short, natural pause between sentences.
+All four women maintain eye contact with the camera.
+
+1.30–2.65 seconds:
+All four women simultaneously say:
+“이제 함께 정해 봐!”
+
+1.30–1.63: 이제
+1.63–2.00: 함께
+2.00–2.35: 정해
+2.35–2.65: 봐
+
+Speak warmly, cheerfully, and clearly, as if inviting close friends to plan their next trip together.
+
+2.65–3.00 seconds:
+All four women finish speaking together.
+They naturally transition into bright, genuine smiles.
+They gently lean toward each other for the final selfie pose.
+
+ACCURATE FACIAL ANIMATION AND LIP SYNC:
+
+Each of the four women must visibly articulate the entire sentence.
+
+Generate realistic Korean speech-driven facial animation for each individual person.
+
+“어” — gently open the jaw and relax the lips.
+“디” — slightly spread the lips horizontally.
+“갈” — naturally open the mouth and articulate the final ㄹ.
+“까” — clearly open the mouth with a distinct final vowel.
+
+“함” — both lips must visibly touch for the final ㅁ consonant.
+“께” — naturally reopen the lips.
+“정해” — smoothly transition between the two vowel shapes.
+“봐” — briefly bring both lips together for ㅂ, then naturally open into the ㅘ vowel.
+
+All four mouths must follow the actual generated Korean audio precisely.
+
+Keep every mouth fully visible throughout the dialogue.
+Maintain natural jaw movement, cheek movement, and realistic facial muscles.
+
+AUDIO REQUIREMENTS:
+
+Generate audible native Korean dialogue.
+Four Korean female voices speaking in unison.
+Clear, warm, youthful, natural voices.
+Synchronized speech onset and ending.
+Consistent speaking rhythm.
+Clean and intelligible studio-quality dialogue.
+Balanced individual voices without distracting echoes.
+Very subtle outdoor ambience.
+
+No background music.
+No additional dialogue.
+No off-screen narration.
+No laughter overlapping the spoken words.
+No shutter sound during speech.
+No English speech.
+No subtitles or captions.
+
+VISUAL REQUIREMENTS:
+
+Realistic smartphone front-facing selfie camera.
+Exactly four women.
+All four faces remain inside the frame.
+The woman wearing the ivory knit sweater holds the camera on the left.
+Natural individual blinking patterns.
+Gentle breeze moving loose strands of hair.
+Subtle independent head movements.
+Warm and genuine expressions.
+Soft natural daylight.
+Stable composition with subtle handheld movement.
+
+No exaggerated facial animation.
+No frozen smiling mouths during speech.
+No silent participants.
+No facial distortion.
+No identity changes.
+No additional people.
+No scene cuts.
+No sudden camera movement.
+No text, logos, or watermarks added to the scene.
+
+Landscape 16:9.
+1920×1080 resolution if available.
+Natural cinematic realism.
+
+If the generated video is longer than three seconds, complete the entire spoken dialogue within the first 2.65 seconds and maintain a natural smiling selfie pose for the remaining duration.
+
+FINAL PRIORITY:
+All four women must clearly and audibly speak the complete Korean sentence together, with accurate synchronized lip movements.
+
+“어디 갈까? 이제 함께 정해 봐!”
