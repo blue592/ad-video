@@ -1,6 +1,6 @@
 # 스토리보드_어디갈까.pdf
 
-[34쪽 제출 PDF](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [광고_어디갈까.mp4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** · [전체 원본 목록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/README.md) · [미디어 재생기 다운로드](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
+[35쪽 제출 PDF](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [광고_어디갈까.mp4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** · [전체 원본 목록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/README.md) · [미디어 재생기 다운로드](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
 
 PDF와 같은 순서로 제작 과정을 정리했다. 파일명 옆에는 사용한 도구를 표시했다. 각 씬의 ‘결과물 바로 보기’에서 영상과 소리를 열 수 있다. 무음 미리보기는 최종 광고에서 발췌했다.
 
@@ -41,6 +41,7 @@ PDF와 같은 순서로 제작 과정을 정리했다. 파일명 옆에는 사�
 - [완성 템플릿 · 오디오](#p32) · 32쪽
 - [보너스 과제 1](#p33) · 33쪽
 - [보너스 과제 2](#bonus2) · 34쪽
+- [보너스 과제 4](#bonus4) · 35쪽
 
 <a id="p02"></a>
 
@@ -971,7 +972,7 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 
 <a id="p33"></a>
 
-## 보너스 기록 · PDF 33~34쪽
+## 보너스 기록 · PDF 33~35쪽
 
 ### 보너스 과제 1 · 공산성에서 네 친구가 함께 말하는 셀카
 
@@ -1077,3 +1078,19 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 프롬프트 수정은 하지 않았다. 기존 광고 및 씬별 기록을 변경하지 않고 보너스 항목으로 분리하였다. 신규 파일은 기존 최대 순번 088 다음인 089, 씬 06 소재 05의 비교 버전 v05를 배정하였다.
 
 [보너스 2 비교 기록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%B3%B4%EB%84%88%EC%8A%A42/README.md) · [스토리보드 PDF 34쪽](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf)
+
+<a id="bonus4"></a>
+
+### 보너스 과제 4 · Google Apps Script에서 Gemini API 호출 · PDF 35쪽
+
+씬 6 마무리 자막을 한 줄 생성하는 요청을 바로 시험할 수 있어 Gemini를 선택했다. [Google 공식 문서](https://ai.google.dev/gemini-api/docs/quickstart)에서 Interactions REST API의 POST 호출 예제를 확인했다.
+
+2026-12-11 19:39(한국 시간)에 Google Apps Script에서 `gemini-4-hydrogen`으로 요청을 보냈다. 응답은 `HTTP 503 (service_unavailable)`이었다. Gemini가 요청 집중으로 재시도를 안내했고 이번 실행에서 자막은 생성되지 않았다.
+
+**실제 입력 프롬프트**
+
+> 여행 플래너 ‘어디갈까’ 광고의 마지막 장면에 들어갈 한국어 자막을 20자 이내로 한 줄만 써 줘.
+
+<img src="원본자료/보너스4/Apps-Script-실행로그.png" width="620" alt="Google Apps Script 실행 로그. 요청과 HTTP 503 응답이 표시됨.">
+
+[제출 PDF 35쪽](제출본-20261210/스토리보드_어디갈까.pdf#page=35)
