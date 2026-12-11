@@ -10,7 +10,7 @@ PDF와 같은 순서로 제작 과정을 정리했다. 파일명 옆에는 사�
 
 [![보너스 1 립싱크, 2 도구 비교, 3 화면 비율, 4 API 실행 로그](제출본-20261210/보너스_결과_비교.jpg)](제출본-20261210/보너스_결과_비교.jpg)
 
-[보너스 1 · 립싱크](#p33) · [보너스 2 · 도구 비교](#bonus2) · [보너스 3 · 화면 비율](#bonus3) · [보너스 4 · API 실행](#bonus4)
+[보너스 1 · 립싱크 · 33쪽](#p33) · [보너스 2 · 도구 비교 · 34쪽](#bonus2) · [보너스 3 · 화면 비율 · 35~37쪽](#bonus3) · [보너스 4 · API 실행 · 38쪽](#bonus4)
 
 
 <a id="p01"></a>
@@ -50,8 +50,8 @@ PDF와 같은 순서로 제작 과정을 정리했다. 파일명 옆에는 사�
 - [완성 템플릿 · 오디오](#p32) · 32쪽
 - [보너스 과제 1](#p33) · 33쪽
 - [보너스 과제 2](#bonus2) · 34쪽
-- [보너스 과제 4](#bonus4) · 35쪽
-- [보너스 과제 3](#bonus3) · 36~38쪽
+- [보너스 과제 3](#bonus3) · 35~37쪽
+- [보너스 과제 4](#bonus4) · 38쪽
 
 <a id="p02"></a>
 
@@ -984,7 +984,7 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 
 ## 보너스 기록 · PDF 33~38쪽
 
-### 보너스 과제 1 · 공산성에서 네 친구가 함께 말하는 셀카
+### 보너스 과제 1 · 공산성에서 네 친구가 함께 말하는 셀카 · PDF 33쪽
 
 **2026-12-11 · [4초 최종 영상](원본자료/보너스1/m02-088-scene-06-08.v02.mp4) · Google Flow**
 
@@ -1053,7 +1053,7 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 
 <a id="bonus2"></a>
 
-### 보너스 과제 2 · 동일 프롬프트를 활용한 영상 생성 도구 비교
+### 보너스 과제 2 · 동일 프롬프트를 활용한 영상 생성 도구 비교 · PDF 34쪽
 
 **2026-12-11 · 씬 6 · Google Flow / Kling AI**
 
@@ -1087,27 +1087,11 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 
 프롬프트 수정은 하지 않았다. 기존 광고 및 씬별 기록을 변경하지 않고 보너스 항목으로 분리하였다. 신규 파일은 기존 최대 순번 088 다음인 089, 씬 06 소재 05의 비교 버전 v05를 배정하였다.
 
-[보너스 2 비교 기록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%B3%B4%EB%84%88%EC%8A%A42/README.md) · [스토리보드 PDF 34쪽](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf)
-
-<a id="bonus4"></a>
-
-### 보너스 과제 4 · Google Apps Script에서 Gemini API 호출 · PDF 35쪽
-
-씬 6 마무리 자막을 한 줄 생성하는 요청을 바로 시험할 수 있어 Gemini를 선택했다. [Google 공식 문서](https://ai.google.dev/gemini-api/docs/quickstart)에서 Interactions REST API의 POST 호출 예제를 확인했다.
-
-2026-12-11 19:39(한국 시간)에 Google Apps Script에서 `gemini-4-hydrogen`으로 요청을 보냈다. 응답은 `HTTP 503 (service_unavailable)`이었다. Gemini가 요청 집중으로 재시도를 안내했고 이번 실행에서 자막은 생성되지 않았다.
-
-**실제 입력 프롬프트**
-
-> 여행 플래너 ‘어디갈까’ 광고의 마지막 장면에 들어갈 한국어 자막을 20자 이내로 한 줄만 써 줘.
-
-<img src="원본자료/보너스4/Apps-Script-실행로그.png" width="620" alt="Google Apps Script 실행 로그. 요청과 HTTP 503 응답이 표시됨.">
-
-[제출 PDF 35쪽](제출본-20261210/스토리보드_어디갈까.pdf#page=35)
+[보너스 2 비교 기록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%B3%B4%EB%84%88%EC%8A%A42/README.md) · [스토리보드 PDF 34쪽](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf#page=34)
 
 <a id="bonus3"></a>
 
-### 보너스 과제 3 · 동일 스토리보드 화면 비율 비교
+### 보너스 과제 3 · 동일 스토리보드 화면 비율 비교 · PDF 35~37쪽
 
 미션의 16:9 완성 영상에서 씬 1~6과 10초 오디오를 가져왔다. 원본 전체를 출력 폭에 맞춰 가운데에 두고 위아래로 아웃페인팅했다. 두 최종본 모두 영상과 오디오 10.000초, 30 fps다.
 
@@ -1126,6 +1110,8 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 - VideoExpander 시험본은 960×960, 5.000초로 내려받았다. Magic Hour 시험본은 480×854, 약 10.04초였으나 배경에 인물이 반복됐다. Luma Dream Machine의 비디오 리프레임(Ray3.2) 시험본은 약 8.03초로 끝났다. 확인한 개별 출력 기준이다.
 - 최종본은 ChatGPT ImageGen에서 원본 약 2초와 9초 프레임을 바탕으로 확장 영역을 생성했다. 9:16 엔딩 초안에서 몸이 끊겨 보여, 옷과 몸통이 화면 아래까지 이어지도록 다시 생성했다. 별도로 자막이 합쳐진 영역을 인페인팅했다.
 - Python(Pillow·NumPy)으로 확장 이미지의 위아래만 분리하고 경계를 합성했다. FFmpeg로 원본 영상과 오디오를 결합했고 FFprobe로 두 결과의 규격과 길이를 확인했다.
+
+[결과 비교 · PDF 35쪽](제출본-20261210/스토리보드_어디갈까.pdf#page=35) · [프롬프트 전문 · PDF 36~37쪽](제출본-20261210/스토리보드_어디갈까.pdf#page=36)
 
 **ImageGen 실제 입력 프롬프트**
 
@@ -1164,3 +1150,19 @@ Edit this exact 9:16 portrait layout. Fill the magenta top with pale sunlight sk
 ```text
 Precise inpainting of this supplied reference. RETAIN exact canvas dimensions/aspect and subject geometry and the two pink bands unchanged. Remove ONLY the beige rounded Korean subtitle card near the bottom of the central photo strip. Restore what is directly behind the card: the four women's existing jackets and knit clothes, matching exact left to right body positions and clothing textures. Preserve the faces, camera, pose, stone backdrop, and all unmasked pixels exactly. Do not move, resize, or crop any elements. No words. We are compositing back only the small removed card region.
 ```
+
+<a id="bonus4"></a>
+
+### 보너스 과제 4 · Google Apps Script에서 Gemini API 호출 · PDF 38쪽
+
+씬 6 마무리 자막을 한 줄 생성하는 요청을 바로 시험할 수 있어 Gemini를 선택했다. [Google 공식 문서](https://ai.google.dev/gemini-api/docs/quickstart)에서 Interactions REST API의 POST 호출 예제를 확인했다.
+
+2026-12-11 19:39(한국 시간)에 Google Apps Script에서 `gemini-4-hydrogen`으로 요청을 보냈다. 응답은 `HTTP 503 (service_unavailable)`이었다. Gemini가 요청 집중으로 재시도를 안내했고 이번 실행에서 자막은 생성되지 않았다.
+
+**실제 입력 프롬프트**
+
+> 여행 플래너 ‘어디갈까’ 광고의 마지막 장면에 들어갈 한국어 자막을 20자 이내로 한 줄만 써 줘.
+
+<img src="원본자료/보너스4/Apps-Script-실행로그.png" width="620" alt="Google Apps Script 실행 로그. 요청과 HTTP 503 응답이 표시됨.">
+
+[제출 PDF 38쪽](제출본-20261210/스토리보드_어디갈까.pdf#page=38)
