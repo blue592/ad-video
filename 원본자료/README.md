@@ -1,8 +1,8 @@
 # 어디갈까 · 원본자료
 
-[스토리보드](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.md) · [제출 PDF](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [최종 MP4](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) · [미디어 재생기 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
+[스토리보드](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.md) · [제출 PDF](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [광고_어디갈까.mp4](../%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** · [미디어 재생기 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
 
-최종본에서 사용한 소재는 스토리보드의 씬별 링크에서 확인할 수 있다. 이 폴더에는 초기 시안·미사용 후보·이전 편집 출력도 함께 보관했다. 씬 5 보관 영상은 040, 최종 편집에 사용된 공통 동작은 065, 씬 6 셀카 생성 원본은 035다. 최초 022 PNG와 480×270 첨부 PNG는 같은 이름으로 보관된 서로 다른 파일이므로 폴더를 구분했다.
+스토리보드에서 사용한 소재는 파일명 옆에 도구 이름을 적고, 각 씬에 연결했다. 이 폴더에는 초기 시안·미사용 후보·이전 편집 출력도 함께 보관했다. 씬 5 보관 영상은 040, 최종 편집에 사용된 공통 동작은 065, 씬 6 셀카 생성 원본은 035다. 최초 022 PNG와 480×270 첨부 PNG는 같은 이름으로 보관된 서로 다른 파일이므로 폴더를 구분했다.
 
 | 폴더 | 내용 | 파일 수 |
 |---|---|---:|
@@ -15,7 +15,7 @@
 | [편집소재](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC) | 연속 인물 영상·인물별 분리 영상·대사·효과음·음악과 편집 중간본 | 66 |
 | [편집출력](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5) | 최종 v02, 이전 렌더, 마스터와 기존 파일명 사본 | 5 |
 | [프롬프트](%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8) | 당시 제작 문안 및 PDF에 첨부된 입력 파일 | 18 |
-| [PDF수록화면](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4) | 최종 영상 캡처 6장과 씬 4 수정 전후 확대 이미지 2장 | 8 |
+| [PDF수록화면](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4) | 광고 캡처 6장, 씬 4 수정 전후 2장, 보너스 1 셀카 3장 | 11 |
 | [미리보기](%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0) | 최종 광고에서 씬 단위로 추출한 무음 반복 미리보기 | 6 |
 | [미사용영상](%EB%AF%B8%EC%82%AC%EC%9A%A9%EC%98%81%EC%83%81) | 최종 광고에 쓰지 않은 생성 영상 | 1 |
 | [영상검수](%EC%98%81%EC%83%81%EA%B2%80%EC%88%98) | 씬별 원본 영상 확인용 프레임 | 5 |
@@ -24,44 +24,44 @@
 
 ## 씬소재
 
-- [m02-016-scene-01-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-016-scene-01-01.v01.webp)
-- [m02-017-scene-02-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-017-scene-02-01.v01.webp)
-- [m02-018-scene-03-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-018-scene-03-01.v01.webp)
-- [m02-019-scene-04-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-019-scene-04-01.v01.webp)
-- [m02-020-scene-05-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-020-scene-05-01.v01.webp)
-- [m02-021-scene-05-01.v02.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-021-scene-05-01.v02.webp)
-- [m02-022-scene-06-01.v01.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.png)
-- [m02-022-scene-06-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp)
-- [m02-027-scene-02-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png)
-- [m02-028-scene-01-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png)
-- [m02-029-scene-03-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png)
-- [m02-030-scene-04-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png)
-- [m02-031-scene-05-01.v03.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png)
-- [m02-032-scene-04-01.v03.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png)
-- [m02-033-scene-06-05.v01.gif](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-033-scene-06-05.v01.gif)
-- [m02-034-scene-06-05.v02.gif](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-034-scene-06-05.v02.gif)
-- [m02-035-scene-06-05.v03.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4)
-- [m02-036-scene-01-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-036-scene-01-01.v01.mp4)
-- [m02-037-scene-02-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-037-scene-02-01.v01.mp4)
-- [m02-038-scene-03-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-038-scene-03-01.v01.mp4)
-- [m02-039-scene-04-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-039-scene-04-01.v01.mp4)
-- [m02-040-scene-05-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-040-scene-05-01.v01.mp4)
-- [어디갈까_편집초안.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%ED%8E%B8%EC%A7%91%EC%B4%88%EC%95%88.mp4)
+- [m02-016-scene-01-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-016-scene-01-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-017-scene-02-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-017-scene-02-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-018-scene-03-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-018-scene-03-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-019-scene-04-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-019-scene-04-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-020-scene-05-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-020-scene-05-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-021-scene-05-01.v02.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-021-scene-05-01.v02.webp) / **ChatGPT 이미지 생성**
+- [m02-022-scene-06-01.v01.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.png) / **Google Flow 영상 035의 첫 화면** · 480×270
+- [m02-022-scene-06-01.v01.webp](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp) / **ChatGPT 이미지 생성**
+- [m02-027-scene-02-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png) / **ChatGPT ImageGen**
+- [m02-028-scene-01-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png) / **ChatGPT ImageGen**
+- [m02-029-scene-03-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png) / **ChatGPT ImageGen**
+- [m02-030-scene-04-01.v02.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) / **ChatGPT ImageGen**
+- [m02-031-scene-05-01.v03.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png) / **ChatGPT ImageGen**
+- [m02-032-scene-04-01.v03.png](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen**
+- [m02-033-scene-06-05.v01.gif](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-033-scene-06-05.v01.gif) / **ChatGPT 원본 이미지**
+- [m02-034-scene-06-05.v02.gif](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-034-scene-06-05.v02.gif) / **ChatGPT 원본 이미지**
+- [m02-035-scene-06-05.v03.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) / **Google Flow**
+- [m02-036-scene-01-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-036-scene-01-01.v01.mp4) / **Google Flow**
+- [m02-037-scene-02-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-037-scene-02-01.v01.mp4) / **Google Flow**
+- [m02-038-scene-03-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-038-scene-03-01.v01.mp4) / **Google Flow**
+- [m02-039-scene-04-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-039-scene-04-01.v01.mp4) / **Google Flow**
+- [m02-040-scene-05-01.v01.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/m02-040-scene-05-01.v01.mp4) / **Google Flow**
+- [어디갈까_편집초안.mp4](%EC%94%AC%EC%86%8C%EC%9E%AC/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%ED%8E%B8%EC%A7%91%EC%B4%88%EC%95%88.mp4) / **Clipchamp**
 
 ## 초기원본
 
-- [m02-016-scene-01-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-016-scene-01-01.v01.png)
-- [m02-017-scene-02-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-017-scene-02-01.v01.png)
-- [m02-018-scene-03-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-018-scene-03-01.v01.png)
-- [m02-019-scene-04-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-019-scene-04-01.v01.png)
-- [m02-020-scene-05-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-020-scene-05-01.v01.png)
-- [m02-021-scene-05-01.v02.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-021-scene-05-01.v02.png)
-- [m02-022-scene-06-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-022-scene-06-01.v01.png)
+- [m02-016-scene-01-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-016-scene-01-01.v01.png) / **ChatGPT 이미지 생성**
+- [m02-017-scene-02-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-017-scene-02-01.v01.png) / **ChatGPT 이미지 생성**
+- [m02-018-scene-03-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-018-scene-03-01.v01.png) / **ChatGPT 이미지 생성**
+- [m02-019-scene-04-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-019-scene-04-01.v01.png) / **ChatGPT 이미지 생성**
+- [m02-020-scene-05-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-020-scene-05-01.v01.png) / **ChatGPT 이미지 생성**
+- [m02-021-scene-05-01.v02.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-021-scene-05-01.v02.png) / **ChatGPT 이미지 생성**
+- [m02-022-scene-06-01.v01.png](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/m02-022-scene-06-01.v01.png) / **ChatGPT 이미지 생성**
 - [파일명대장.md](%EC%B4%88%EA%B8%B0%EC%9B%90%EB%B3%B8/%ED%8C%8C%EC%9D%BC%EB%AA%85%EB%8C%80%EC%9E%A5.md)
 
 ## 첨부원형
 
-- [m02-022-scene-06-01.v01.gif](%EC%B2%A8%EB%B6%80%EC%9B%90%ED%98%95/m02-022-scene-06-01.v01.gif)
+- [m02-022-scene-06-01.v01.gif](%EC%B2%A8%EB%B6%80%EC%9B%90%ED%98%95/m02-022-scene-06-01.v01.gif) / **Google Flow 영상 035의 첫 화면** · 480×270
 
 ## 참고이미지
 
@@ -72,98 +72,98 @@
 
 ## 음성
 
-- [m02-023-scene-01-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav)
-- [m02-024-scene-02-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav)
-- [m02-025-scene-03-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav)
-- [m02-026-scene-04-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav)
-- [편집_scene-05_동시발화.v01.wav](%EC%9D%8C%EC%84%B1/%ED%8E%B8%EC%A7%91_scene-05_%EB%8F%99%EC%8B%9C%EB%B0%9C%ED%99%94.v01.wav)
-- [편집_scene-06_합동내레이션.v01.wav](%EC%9D%8C%EC%84%B1/%ED%8E%B8%EC%A7%91_scene-06_%ED%95%A9%EB%8F%99%EB%82%B4%EB%A0%88%EC%9D%B4%EC%85%98.v01.wav)
+- [m02-023-scene-01-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**
+- [m02-024-scene-02-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) / **Google AI Studio**
+- [m02-025-scene-03-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) / **Google AI Studio**
+- [m02-026-scene-04-02.v01.wav](%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav) / **Google AI Studio**
+- [편집_scene-05_동시발화.v01.wav](%EC%9D%8C%EC%84%B1/%ED%8E%B8%EC%A7%91_scene-05_%EB%8F%99%EC%8B%9C%EB%B0%9C%ED%99%94.v01.wav) / **Google AI Studio 음성 원본**
+- [편집_scene-06_합동내레이션.v01.wav](%EC%9D%8C%EC%84%B1/%ED%8E%B8%EC%A7%91_scene-06_%ED%95%A9%EB%8F%99%EB%82%B4%EB%A0%88%EC%9D%B4%EC%85%98.v01.wav) / **Google AI Studio 음성 원본**
 
 ## 효과음
 
-- [어디갈까_딩동_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EB%94%A9%EB%8F%99_v01.wav)
-- [어디갈까_사락 _04초 _v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%82%AC%EB%9D%BD%20_04%EC%B4%88%20_v01.wav)
-- [어디갈까_셀카셔터_찰칵_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%85%80%EC%B9%B4%EC%85%94%ED%84%B0_%EC%B0%B0%EC%B9%B5_v01.wav)
-- [어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
-- [어디갈까_야외셀카_바람과웃음_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%95%BC%EC%99%B8%EC%85%80%EC%B9%B4_%EB%B0%94%EB%9E%8C%EA%B3%BC%EC%9B%83%EC%9D%8C_v01.wav)
-- [어디갈까_지도핀_톡_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%A7%80%EB%8F%84%ED%95%80_%ED%86%A1_v01.wav)
+- [어디갈까_딩동_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EB%94%A9%EB%8F%99_v01.wav) / **Stable Audio**
+- [어디갈까_사락 _04초 _v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%82%AC%EB%9D%BD%20_04%EC%B4%88%20_v01.wav) / **Stable Audio**
+- [어디갈까_셀카셔터_찰칵_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%85%80%EC%B9%B4%EC%85%94%ED%84%B0_%EC%B0%B0%EC%B9%B5_v01.wav) / **Stable Audio**
+- [어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
+- [어디갈까_야외셀카_바람과웃음_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%95%BC%EC%99%B8%EC%85%80%EC%B9%B4_%EB%B0%94%EB%9E%8C%EA%B3%BC%EC%9B%83%EC%9D%8C_v01.wav) / **Stable Audio**
+- [어디갈까_지도핀_톡_v01.wav](%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%A7%80%EB%8F%84%ED%95%80_%ED%86%A1_v01.wav) / **Stable Audio**
 
 ## 편집소재
 
 - [gongsanseong-reference.png](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/gongsanseong-reference.png)
-- [m02-041-scene-01-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02-fit.wav)
-- [m02-041-scene-01-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02.mp3)
-- [m02-041-scene-01-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02.wav)
-- [m02-042-scene-05-01.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02-fit.wav)
-- [m02-042-scene-05-01.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02.mp3)
-- [m02-042-scene-05-01.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02.wav)
-- [m02-043-scene-06-01.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02-fit.wav)
-- [m02-043-scene-06-01.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02.mp3)
-- [m02-043-scene-06-01.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02.wav)
-- [m02-044-scene-02-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02-fit.wav)
-- [m02-044-scene-02-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02.mp3)
-- [m02-044-scene-02-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02.wav)
-- [m02-045-scene-05-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02-fit.wav)
-- [m02-045-scene-05-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02.mp3)
-- [m02-045-scene-05-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02.wav)
-- [m02-046-scene-06-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02-fit.wav)
-- [m02-046-scene-06-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02.mp3)
-- [m02-046-scene-06-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02.wav)
-- [m02-047-scene-03-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02-fit.wav)
-- [m02-047-scene-03-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02.mp3)
-- [m02-047-scene-03-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02.wav)
-- [m02-048-scene-05-03.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02-fit.wav)
-- [m02-048-scene-05-03.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02.mp3)
-- [m02-048-scene-05-03.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02.wav)
-- [m02-049-scene-06-03.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02-fit.wav)
-- [m02-049-scene-06-03.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02.mp3)
-- [m02-049-scene-06-03.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02.wav)
-- [m02-050-scene-04-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02-fit.wav)
-- [m02-050-scene-04-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02.mp3)
-- [m02-050-scene-04-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02.wav)
-- [m02-051-scene-05-04.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02-fit.wav)
-- [m02-051-scene-05-04.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02.mp3)
-- [m02-051-scene-05-04.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02.wav)
-- [m02-052-scene-06-04.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02-fit.wav)
-- [m02-052-scene-06-04.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02.mp3)
-- [m02-052-scene-06-04.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02.wav)
-- [m02-053-ui-tap.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav)
-- [m02-054-ui-swish.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-054-ui-swish.v01.wav)
-- [m02-055-ui-confirm.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav)
-- [m02-056-share-notification.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-056-share-notification.v01.wav)
-- [m02-057-selfie-shutter.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-057-selfie-shutter.v01.wav)
-- [m02-058-ending-music.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-058-ending-music.v01.wav)
-- [m02-060-character-A.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-060-character-A.v01.mp4)
-- [m02-061-character-B.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-061-character-B.v01.mp4)
-- [m02-062-character-C.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-062-character-C.v01.mp4)
-- [m02-063-character-D.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-063-character-D.v01.mp4)
-- [m02-064-scene-06-05.v04.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4)
-- [m02-065-common-continuity.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
-- [m02-066-character-A.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-066-character-A.v02.mp4)
-- [m02-067-character-B.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-067-character-B.v02.mp4)
-- [m02-068-character-C.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-068-character-C.v02.mp4)
-- [m02-069-character-D.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-069-character-D.v02.mp4)
-- [m02-070-character-A.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-070-character-A.v03.mp4)
-- [m02-071-character-B.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-071-character-B.v03.mp4)
-- [m02-072-character-C.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-072-character-C.v03.mp4)
-- [m02-073-character-D.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-073-character-D.v03.mp4)
-- [m02-075-common-10s-picture.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-075-common-10s-picture.v02.mp4)
-- [m02-076-scene-01-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav)
-- [m02-077-scene-02-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav)
-- [m02-078-scene-03-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav)
-- [m02-079-scene-04-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav)
-- [m02-080-scene-05-05.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav)
-- [m02-081-scene-06-06.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav)
-- [m02-082-common-ending-music.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-082-common-ending-music.v02.wav)
-- [어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+- [m02-041-scene-01-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-041-scene-01-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-041-scene-01-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-041-scene-01-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-042-scene-05-01.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-042-scene-05-01.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-042-scene-05-01.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-042-scene-05-01.v02.wav) / **FFmpeg WAV 출력**
+- [m02-043-scene-06-01.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-043-scene-06-01.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-043-scene-06-01.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-043-scene-06-01.v02.wav) / **FFmpeg WAV 출력**
+- [m02-044-scene-02-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-044-scene-02-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-044-scene-02-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-044-scene-02-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-045-scene-05-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-045-scene-05-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-045-scene-05-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-045-scene-05-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-046-scene-06-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-046-scene-06-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-046-scene-06-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-046-scene-06-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-047-scene-03-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-047-scene-03-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-047-scene-03-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-047-scene-03-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-048-scene-05-03.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-048-scene-05-03.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-048-scene-05-03.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-048-scene-05-03.v02.wav) / **FFmpeg WAV 출력**
+- [m02-049-scene-06-03.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-049-scene-06-03.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-049-scene-06-03.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-049-scene-06-03.v02.wav) / **FFmpeg WAV 출력**
+- [m02-050-scene-04-02.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-050-scene-04-02.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-050-scene-04-02.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-050-scene-04-02.v02.wav) / **FFmpeg WAV 출력**
+- [m02-051-scene-05-04.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-051-scene-05-04.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-051-scene-05-04.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-051-scene-05-04.v02.wav) / **FFmpeg WAV 출력**
+- [m02-052-scene-06-04.v02-fit.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02-fit.wav) / **FFmpeg WAV 출력**
+- [m02-052-scene-06-04.v02.mp3](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02.mp3) / **연결된 WAV 편집 · FFmpeg**
+- [m02-052-scene-06-04.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-052-scene-06-04.v02.wav) / **FFmpeg WAV 출력**
+- [m02-053-ui-tap.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav) / **Python**
+- [m02-054-ui-swish.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-054-ui-swish.v01.wav) / **Python**
+- [m02-055-ui-confirm.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav) / **Python**
+- [m02-056-share-notification.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-056-share-notification.v01.wav) / **Python**
+- [m02-057-selfie-shutter.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-057-selfie-shutter.v01.wav) / **Python**
+- [m02-058-ending-music.v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-058-ending-music.v01.wav) / **Python**
+- [m02-060-character-A.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-060-character-A.v01.mp4) / **FFmpeg 편집**
+- [m02-061-character-B.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-061-character-B.v01.mp4) / **FFmpeg 편집**
+- [m02-062-character-C.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-062-character-C.v01.mp4) / **FFmpeg 편집**
+- [m02-063-character-D.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-063-character-D.v01.mp4) / **FFmpeg 편집**
+- [m02-064-scene-06-05.v04.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4) / **Google Flow 원본 · FFmpeg 편집**
+- [m02-065-common-continuity.v01.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
+- [m02-066-character-A.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-066-character-A.v02.mp4) / **FFmpeg 편집**
+- [m02-067-character-B.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-067-character-B.v02.mp4) / **FFmpeg 편집**
+- [m02-068-character-C.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-068-character-C.v02.mp4) / **FFmpeg 편집**
+- [m02-069-character-D.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-069-character-D.v02.mp4) / **FFmpeg 편집**
+- [m02-070-character-A.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-070-character-A.v03.mp4) / **FFmpeg 편집**
+- [m02-071-character-B.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-071-character-B.v03.mp4) / **FFmpeg 편집**
+- [m02-072-character-C.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-072-character-C.v03.mp4) / **FFmpeg 편집**
+- [m02-073-character-D.v03.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-073-character-D.v03.mp4) / **FFmpeg 편집**
+- [m02-075-common-10s-picture.v02.mp4](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-075-common-10s-picture.v02.mp4) / **FFmpeg 편집**
+- [m02-076-scene-01-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-077-scene-02-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-078-scene-03-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-079-scene-04-02.v03.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-080-scene-05-05.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-081-scene-06-06.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집**
+- [m02-082-common-ending-music.v02.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-082-common-ending-music.v02.wav) / **Python 합성 · FFmpeg 편집**
+- [어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
 ## 편집출력
 
-- [m02-074-common-final.v01.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/m02-074-common-final.v01.mp4)
-- [m02-083-common-final.v02.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/m02-083-common-final.v02.mp4)
-- [render-master.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/render-master.mp4)
-- [광고_어디갈까_10초_원래목소리.v02.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_10%EC%B4%88_%EC%9B%90%EB%9E%98%EB%AA%A9%EC%86%8C%EB%A6%AC.v02.mp4)
-- [광고_어디갈까_수정본.v01.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%88%98%EC%A0%95%EB%B3%B8.v01.mp4)
+- [m02-074-common-final.v01.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/m02-074-common-final.v01.mp4) / **FFmpeg 출력**
+- [m02-083-common-final.v02.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/m02-083-common-final.v02.mp4) / **HyperFrames · FFmpeg**
+- [render-master.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/render-master.mp4) / **FFmpeg 출력**
+- [광고_어디갈까_10초_원래목소리.v02.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_10%EC%B4%88_%EC%9B%90%EB%9E%98%EB%AA%A9%EC%86%8C%EB%A6%AC.v02.mp4) / **FFmpeg 출력**
+- [광고_어디갈까_수정본.v01.mp4](%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%88%98%EC%A0%95%EB%B3%B8.v01.mp4) / **FFmpeg 출력**
 
 ## 프롬프트
 
@@ -196,6 +196,9 @@
 - [frame-4.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/frame-4.jpg)
 - [frame-5.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/frame-5.jpg)
 - [frame-6.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/frame-6.jpg)
+- [bonus1-750.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-750.jpg) / **FFmpeg** · 보너스 1 7.50초
+- [bonus1-850.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-850.jpg) / **FFmpeg** · 보너스 1 8.50초
+- [bonus1-960.jpg](PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-960.jpg) / **FFmpeg** · 보너스 1 9.60초
 
 ## 미리보기
 
@@ -208,7 +211,7 @@
 
 ## 미사용영상
 
-- [Firefly (1).mp4](%EB%AF%B8%EC%82%AC%EC%9A%A9%EC%98%81%EC%83%81/Firefly%20%281%29.mp4)
+- [Firefly (1).mp4](%EB%AF%B8%EC%82%AC%EC%9A%A9%EC%98%81%EC%83%81/Firefly%20%281%29.mp4) / **Adobe Firefly**
 
 ## 영상검수
 

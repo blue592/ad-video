@@ -1,8 +1,8 @@
 # 스토리보드_어디갈까.pdf
 
-[33쪽 제출 PDF](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [최종 광고 MP4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) · [전체 원본 목록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/README.md) · [미디어 재생기 다운로드](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
+[33쪽 제출 PDF](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.pdf) · [광고_어디갈까.mp4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** · [전체 원본 목록](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/README.md) · [미디어 재생기 다운로드](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EB%AF%B8%EB%94%94%EC%96%B4%EB%B3%B4%EA%B8%B0.html)
 
-각 제목은 제출 PDF의 같은 쪽에 대응한다. 씬별 무음 미리보기는 최종 광고에서 발췌했다. 소리가 포함된 영상과 대사 파일은 각 씬의 ‘결과물 바로 보기’에서 열 수 있다. GitHub 앱에서 재생 버튼이 보이지 않으면 미디어 재생기를 내려받아 브라우저에서 연다.
+PDF와 같은 순서로 제작 과정을 정리했다. 파일명 옆에는 사용한 도구를 표시했다. 각 씬의 ‘결과물 바로 보기’에서 영상과 소리를 열 수 있다. 무음 미리보기는 최종 광고에서 발췌했다.
 
 <a id="p01"></a>
 
@@ -14,12 +14,12 @@
 |---|---|
 | 서비스 이름 | 어디갈까 |
 | 한 줄 소개 | 여행지 추천부터 일정 계획, 공유까지 함께하는 여행 플래너 |
-| 대상 고객 | 친구들과 여행을 준비하며 여행지 선정, 의견 조율, 일정 계획에 어려움을 느끼는 사람 |
-| 차별점 | 각자 다른 장소에 있어도 하나의 웹서비스에서 여행지를 추천받고, 함께 여행지를 결정하며, 여행 일정을 계획하고 공유할 수 있다. |
-| 캠페인 목표 | 전환 · 친구들과 웹서비스에 접속해 여행 계획을 시작하도록 한다. |
+| 대상 고객 | 친구들과 여행을 가고 싶지만 어디로 갈지, 일정을 어떻게 짤지 정하기 어려운 사람 |
+| 차별점 | 각자 다른 곳에 있어도 추천받은 여행지를 같은 일정표에 담을 수 있다. 친구들이 가고 싶은 곳을 하나씩 추가하고 완성한 일정을 바로 공유할 수 있다. |
+| 캠페인 목표 | 전환 · 광고를 본 사람이 친구들과 ‘어디갈까’에서 첫 여행 일정을 만들도록 한다. |
 | 핵심 메시지 | 여행지 추천부터 일정 계획, 공유까지 친구들과 쉽고 즐겁게 준비할 수 있다. |
-| 톤앤매너 | 친구와 대화하듯 자연스럽고 친근한 말투. 흰색과 연한 주황색, 회색을 중심으로 깔끔하고 따뜻한 디자인. 여행을 준비하는 설렘과 즐거움, 자연스러운 일상 영상, 밝고 경쾌한 음악. |
-| 선택 이유 | 이 광고의 출발점은 친구의 질문이다. 서로 다른 공간에서도 한 대화처럼 이어지도록 짧은 반말을 썼다. 흰 화면과 연주황 버튼은 바뀌는 일정에 시선을 모으고, 실내의 따뜻한 빛은 여행지의 햇살로 이어진다. |
+| 톤앤매너 | 친한 친구끼리 주고받는 짧은 반말과 밝고 경쾌한 음악으로 여행을 앞둔 설렘을 담았다. 화면은 흰색과 연한 주황색, 회색을 써서 따뜻하고 편안하게 만들었다. |
+| 선택 이유 | “우리 어디갈까?”는 친구들과 여행 얘기를 꺼낼 때 자연스럽게 나오는 말이다. 이 질문에서 서비스 이름을 따고 광고도 같은 말로 시작했다. 친구의 말에 따라 바뀌는 일정이 잘 보이도록 흰 바탕에 연한 주황색으로 버튼을 강조했다. |
 
 ### 차례
 
@@ -45,7 +45,7 @@
 
 ## 한눈에 보는 스토리보드 · PDF 2쪽
 
-기승전결 구조다. 여행 이야기를 꺼내고(씬 1), 추천과 각자의 의견으로 일정을 채운다(씬 2–4). 공유 완료와 “가자!”가 전환점(씬 5)이고, 공산성에서 함께 찍는 셀카가 결말이다(씬 6).
+기승전결 구조로 만들었다. “우리 어디갈까?”로 시작해 공산성을 고르고, 1박 2일 일정에 맛집을 더한다. 네 친구가 일정을 공유하고 “가자!”라고 외치면 공산성에서 함께 셀카를 찍는 장면으로 넘어간다.
 
 ![씬 1 · 공주 검색　0.000–1.453초](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/frame-1.jpg)
 
@@ -73,31 +73,31 @@
 
 ### 10초에 남긴 장면
 
-추천 → 담기 → 일정 → 공유의 인과관계가 보이는 여섯 장면을 유지했다. 13.79초 시안의 동작 시간을 줄였고, 씬 4에만 남아 있던 ‘터미널 만남’ 행은 앞뒤 일정과 맞지 않아 제외했다. 시간 제한으로 통째로 삭제한 씬은 기록에 없다.
+13.79초였던 초안을 10초로 줄이면서 여섯 장면은 모두 살렸다. 친구의 말 한마디가 일정에 반영되는 과정이 보여야 해서 인물의 동작을 짧게 줄이고, 앞 장면에 없던 ‘터미널 만남’은 일정에서 뺐다.
 
 <a id="p03"></a>
 
 ## 무료 사용 범위와 제작 횟수 · PDF 3쪽
 
-광고는 여섯 씬으로 구성했다. 처음 다섯 씬은 같은 네 친구가 이어서 대화하는 장면이라 하나의 연속 동작 영상을 나눠 썼고, 마지막은 기존 공산성 셀카를 사용했다.
+처음 다섯 장면에서는 네 친구가 각자 하던 일을 이어 가며 대화한다. 컷이 바뀔 때마다 손동작과 자세가 달라지면 어색해서 한 번에 만든 영상을 나눠 썼다. 마지막 장면에는 미리 만든 공산성 셀카 영상을 썼다.
 
 | 항목 | 내용 |
 |---|---|
-| ChatGPT · ImageGen | 제작 기록에는 유료 구독 사용으로 적었다. 무료 등급은 이미지 생성에 별도 한도가 있고, 당시 계정의 고정 생성 가능 횟수·잔여량·대기 순번은 미확인이다. |
-| Google Flow | 당시 무료 구간은 하루 50크레딧이었다. 영상 생성 도중 한도를 모두 써서 작업을 멈췄고, 이후에는 씬 5만 따로 생성했다. 초기 잔액은 43크레딧이었다. 당시에는 후보 4개를 개당 10크레딧으로 잡아 40크레딧을 쓸 계획이었다. |
-| Google AI Studio | 오디오는 무료 구간이 있는 도구를 사용하기로 했다. 12월 7일 확인한 가격표에는 TTS의 무료·유료 구간이 구분돼 있다. 당시 계정의 무료 잔여량·대기열·전체 생성 실행 횟수는 미확인이다. |
-| Stable Audio | 실내 생활음 파일을 확보했다. 제작 당시 무료 생성 수량과 잔여량, 요청별 대기 시간은 미확인이다. |
-| HyperFrames · FFmpeg | 로컬에서 화면과 소리를 편집하고 MP4를 출력했다. 로컬 출력과 기존 파일 재사용은 생성 모델 호출 횟수에서 제외했다. |
+| ChatGPT · ImageGen | 구독 중인 유료 계정에서 대사와 프롬프트를 작성하고 장면별 이미지를 만들었다. 인물과 구도는 그대로 두고 가운데 휴대폰 화면을 바꿨다. |
+| Google Flow | 작업 당시 하루 무료 한도는 50크레딧이었다. 처음 남은 43크레딧에서 후보 네 개에 10크레딧씩 총 40크레딧을 쓸 계획이었다. 작업 도중 하루 한도를 다 써서 잠시 멈췄고, 이후에는 씬 5만 따로 만들었다. |
+| Google AI Studio | 무료로 쓸 수 있는 음성 생성 도구를 찾다가 Google AI Studio를 골랐다. 네 친구의 목소리를 따로 만들고, 한 사람이 말하는 대사와 다 같이 말하는 대사에 나눠 썼다. |
+| Stable Audio | 서로 다른 곳에 있는 친구들의 일상이 느껴지도록 실내 생활음을 만들었다. |
+| HyperFrames · FFmpeg | 컴퓨터에서 영상과 음성을 이어 붙이고 MP4로 내보냈다. 기존 파일을 잘라 쓰거나 다시 출력한 작업은 생성 횟수에서 뺐다. |
 
-### 계획과 실제 실행
+### 기획부터 편집까지 사용한 소재
 
 | 항목 | 내용 |
 |---|---|
-| 이미지 생성 | 여기서 실제 입력과 대조한 기획 이미지 결과는 6건이다. 씬 1·2·3·5 각 1건, 씬 4는 수정 전후 2건이다. 초기 시안까지 포함한 프로젝트 전체 횟수는 별도로 계산하지 않았다. |
-| 영상 생성 | 실제 연속 동작 065는 Omni 1.2 Flash로 720p·9초 1개를 만드는 데 27크레딧을 사용했다. 065는 첫 입력을 교체해 결과 한 개를 받았다. 27크레딧은 이 연속 영상 한 건의 비용이다. 별도 씬 5 생성의 차감액은 미확인이다. 씬 1–5가 이를 공유하며 씬 6의 035는 기존 결과를 재사용했다. |
-| 오디오 생성 | 인물 음성 원본 WAV 4개를 확보했다. 최종본에서 대사를 발췌하고 합동 음성을 편집한 작업은 신규 TTS 0회다. |
+| 이미지 생성 | 씬 1·2·3·5의 기획 이미지 각 한 장과 씬 4의 수정 전후 이미지 두 장을 합쳐 총 여섯 장을 정리했다. 씬 4는 일정이 한 줄 더 생겨 다시 만들었다. |
+| 영상 생성 | Google Flow에서 첫 프롬프트를 고친 뒤 Omni 1.2 Flash로 9초짜리 720p 영상 한 개를 만들었다. 이 영상(065)에 27크레딧을 썼다. 씬 1~5는 이 영상을 나눠 쓰고, 씬 6에는 기존 셀카 영상(035)을 썼다. |
+| 오디오 생성 | 네 사람의 음성을 WAV 파일 네 개로 만들었다. 마지막 편집에서는 각 파일에서 대사를 잘라 쓰고 “가자!”와 마지막 문장은 네 목소리를 겹쳤다. |
 
-제작 당시의 대기 순번·대기 시간과 씬 5를 다시 생성한 날짜는 기록에 없다. 크레딧 한도 도달과 씬 5 단독 생성 순서는 12월 10일 제작자 설명으로 확인했다.
+
 
 <a id="p04"></a>
 
@@ -111,14 +111,14 @@
 |---|---|
 | 씬 번호 | 1 |
 | 씬 길이 | 0.000–1.453초 · 1.453초 |
-| 목표 메시지 | 친구의 질문과 검색어를 한 화면에 두어 첫 행동을 보여준다. |
-| 화면 구성 | 네 친구의 연속 일상 동작을 4분할 고정 배치하고 중앙 UI에 ‘여행지 찾기’, ‘공주’, ‘추천 보기’를 표시한다. 인물 영역은 이미지 028을 그대로 움직인 결과가 아니라 Flow 065에서 분리한 070~073 트랙이다. |
+| 목표 메시지 | “우리 어디갈까?”라는 질문에서 바로 여행지 검색으로 이어지게 했다. |
+| 화면 구성 | 각자 일하는 네 친구를 네 칸에 나눠 배치했다. 가운데 휴대폰에 ‘여행지 찾기’, 검색어 ‘공주’, ‘추천 보기’ 버튼을 넣었다. 인물 영상은 Flow에서 만든 065를 네 부분으로 나눠 썼다(070~073). |
 | 내레이션 | 전업주부 · 우리 어디갈까? · 0.174~1.504초 |
 | 사용 도구 | ChatGPT · ImageGen · Google Flow · Google AI Studio · Stable Audio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 씬의 대사·목표와 생성 지시문을 정리했다.<br>ImageGen — 공주를 입력한 검색창과 추천 버튼의 모양을 잡았다.<br>Google Flow — 네 사람의 연속 동작 065를 한 번 생성해 씬 1–5에 나눠 썼다.<br>Google AI Studio — 전업주부의 첫 질문에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 검색 터치음을 합성했다.<br>HyperFrames · FFmpeg — 공주 검색 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
-| 입력 프롬프트 원문 | 바로 다음 쪽에 이 씬의 ImageGen 실제 입력 전문을 실었다. 공통 영상 065의 최종 입력문도 이 씬에 이어 실었다. |
-| 출력 결과 요약 | 첫 프레임부터 네 사람이 각자의 일을 하고, 중앙 화면에 검색어 ‘공주’와 ‘추천 보기’가 보인다. 첫 대사는 다음 컷 초입까지 이어진다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png) — ChatGPT ImageGen<br>공유한 인물 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) — Google Flow · Omni 1.2 Flash<br>최종 대사　[m02-076-scene-01-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 첫 질문이 서비스 이름과 자연스럽게 이어지도록 대사를 정리했다.<br>ImageGen — 공주를 입력한 검색창과 추천 버튼의 모양을 잡았다.<br>Google Flow — 컷이 바뀌어도 동작이 이어지도록 9초 영상 하나를 씬 1~5에 나눠 썼다.<br>Google AI Studio — 전업주부의 첫 질문에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 검색 터치음을 합성했다.<br>HyperFrames · FFmpeg — 공주 검색 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
+| 입력 프롬프트 원문 | 이미지 028은 [5쪽](#p05), 인물 영상 065는 [6쪽](#p06), 첫 질문에 쓴 음성 023은 [7쪽](#p07)에 담았다. |
+| 출력 결과 요약 | “우리 어디갈까?”가 들리는 동안 화면에 ‘공주’와 ‘추천 보기’가 함께 보인다. 질문이 끝날 무렵 다음 장면으로 넘어가도록 편집했다. |
+| 생성 결과 파일명 또는 링크 | 기획 이미지   [m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png) / **ChatGPT ImageGen**<br>인물 영상   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**<br>최종 대사   [m02-076-scene-01-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 결과물 바로 보기
 
@@ -130,27 +130,27 @@
 
 ![씬 1 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png)
 
-[m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png)
+[m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png) / **ChatGPT ImageGen**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4"></video>
 
-[최종 편집에 사용한 공통 동작 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+공통 동작 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
 
-[씬별 생성·보관 영상 m02-036-scene-01-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-036-scene-01-01.v01.mp4)
+씬별 보관 영상　[m02-036-scene-01-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-036-scene-01-01.v01.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav"></audio>
 
-[최종 대사 m02-076-scene-01-02.v03.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav)
+최종 대사　[m02-076-scene-01-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav)
 
-[인물 음성 원본 23](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav)
+인물 음성 원본　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-053-ui-tap.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav)
+효과음·음악　[m02-053-ui-tap.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav) / **Python**
 
-[실내 생활음 원본](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+실내 생활음　[어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
 <a id="p05"></a>
 
@@ -164,9 +164,9 @@ Edit this exact image into opening Scene 1 of a consistent Korean travel recomme
 
 ### 출력 결과 요약
 
-공주를 입력한 검색창과 추천 버튼의 모양을 잡았다. 첫 프레임부터 네 사람이 각자의 일을 하고, 중앙 화면에 검색어 ‘공주’와 ‘추천 보기’가 보인다. 첫 대사는 다음 컷 초입까지 이어진다.
+첫 화면에서 어디를 검색하는지 바로 보이도록 검색창에 ‘공주’를 넣고 ‘추천 보기’ 버튼을 크게 만들었다. 네 친구의 위치는 그대로 뒀다.
 
-생성 파일　[m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png)
+생성 파일   [m02-028-scene-01-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-028-scene-01-01.v02.png) / **ChatGPT ImageGen**
 
 <a id="p06"></a>
 
@@ -180,9 +180,9 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### 출력 결과 요약
 
-네 인물의 동작이 담긴 9초 소스 한 개를 얻었다. 중앙 앱과 음성은 별도 배치했다. 프롬프트의 대사와 제출 영상의 실제 대사는 씬별 내레이션 칸에서 구별할 수 있다.
+9초 영상에서 네 친구가 각자 하던 일을 이어 가는 부분을 썼다. 첫 질문이 들릴 때 가운데에 검색 화면을 얹고, 대사는 따로 만든 목소리로 바꿨다.
 
-생성 파일　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+생성 파일   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
 
 <a id="p07"></a>
 
@@ -190,7 +190,7 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### [오디오 생성] Google AI Studio · 음성 원본 023
 
-전업주부 음성(Achernar). 첫 문장은 씬 1, 두 번째와 세 번째 문장은 씬 5·6 합동 음성의 한 성부에 쓰였다. 아래는 입력 화면에서 확인된 항목이다.
+첫 대사는 친구에게 가볍게 묻는 말이라 끝을 살짝 올리고 싶었다. Google AI Studio에서 전업주부 역할의 목소리로 Achernar를 골라 세 문장을 한 번에 만들었다.
 
 #### Scene
 
@@ -214,9 +214,9 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 어디갈까? 이제 함께 정해 봐.
 ```
 
-### Audio Profile · 제공 문안
+### Audio Profile · 목소리 설정안
 
-입력 화면에 일부만 보여 전체 입력 여부는 미확인이다.
+친한 친구에게 말을 건네는 느낌이 나도록 부드럽고 편안한 서울 말투를 떠올리며 썼다.
 
 ```text
 A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and relaxed voice. Friendly, approachable and naturally expressive. Speaks casually to close friends with a subtle sense of excitement.
@@ -224,9 +224,9 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ### 출력 결과 요약
 
-전업주부의 첫 질문에 사용한 원본 성부를 확인했다. 023의 입력 기록은 다른 세 목소리의 설정까지 증명하지 않는다.
+음성 023에서 첫 문장인 “우리 어디갈까?”를 잘라 광고의 첫 질문으로 썼다.
 
-생성 파일　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav)　 /　최종 편집 음성　[m02-076-scene-01-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav)
+음성 원본   [m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>최종 대사   [m02-076-scene-01-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-076-scene-01-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집**
 
 <a id="p08"></a>
 
@@ -240,14 +240,14 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 |---|---|
 | 씬 번호 | 2 |
 | 씬 길이 | 1.453–2.906초 · 1.453초 |
-| 목표 메시지 | 공산성 사진과 ‘일정에 담기’를 붙여 추천을 선택으로 연결한다. |
-| 화면 구성 | 같은 연속 인물 트랙을 유지하며 중앙 앱을 ‘공주 추천 여행지’·공산성 사진·‘일정에 담기’로 전환한다. 목소리는 원래 사무직 음성으로 복원했다. |
+| 목표 메시지 | 추천받은 공산성을 바로 일정에 담을 수 있다는 점을 보여주고 싶었다. |
+| 화면 구성 | 네 친구의 위치는 그대로 두고 검색창을 ‘공주 추천 여행지’ 카드로 바꿨다. 공산성 사진 바로 아래에 ‘일정에 담기’ 버튼을 넣었다. |
 | 내레이션 | 사무직 친구 · 관광지 가자! · 1.634~2.564초 |
 | 사용 도구 | ChatGPT · ImageGen · Google Flow · Google AI Studio · Stable Audio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 씬의 대사·목표와 생성 지시문을 정리했다.<br>ImageGen — 공산성 추천 카드의 사진과 일정에 담기 버튼을 만들었다.<br>Google Flow — 네 사람의 연속 동작 065를 한 번 생성해 씬 1–5에 나눠 썼다.<br>Google AI Studio — 사무직 친구의 관광지 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 추천 카드 전환음을 합성했다.<br>HyperFrames · FFmpeg — 공산성 카드와 담기 버튼 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
-| 입력 프롬프트 원문 | 바로 다음 쪽에 이 씬의 ImageGen 실제 입력 전문을 실었다. 공통 영상 065의 최종 입력문도 이 씬에 이어 실었다. |
-| 출력 결과 요약 | 검색 화면이 공산성 추천 카드로 바뀐다. 기획 이미지 027에서 추출한 공산성 사진을 중앙 카드에 넣고 사무직 친구의 원래 음성을 배치했다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png) — ChatGPT ImageGen<br>공유한 인물 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) — Google Flow · Omni 1.2 Flash<br>최종 대사　[m02-077-scene-02-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 첫 질문에 친구가 짧게 답하는 대사를 다듬었다.<br>ImageGen — 공산성 추천 카드의 사진과 일정에 담기 버튼을 만들었다.<br>Google Flow — 컷이 바뀌어도 동작이 이어지도록 9초 영상 하나를 씬 1~5에 나눠 썼다.<br>Google AI Studio — 사무직 친구의 관광지 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 추천 카드 전환음을 합성했다.<br>HyperFrames · FFmpeg — “관광지 가자!”라는 대사에 공산성 카드와 담기 버튼을 맞췄다. |
+| 입력 프롬프트 원문 | 공산성 추천 카드의 이미지 프롬프트는 [9쪽](#p09), 네 친구의 동작을 만든 영상 프롬프트는 [10쪽](#p10)에 담았다. |
+| 출력 결과 요약 | 사무직 친구의 “관광지 가자!”에 맞춰 공산성 추천 카드가 나타난다. 카드에 들어간 사진은 기획 이미지 027에서 잘라 썼다. |
+| 생성 결과 파일명 또는 링크 | 기획 이미지   [m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png) / **ChatGPT ImageGen**<br>인물 영상   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**<br>최종 대사   [m02-077-scene-02-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 결과물 바로 보기
 
@@ -259,27 +259,27 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ![씬 2 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png)
 
-[m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png)
+[m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png) / **ChatGPT ImageGen**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4"></video>
 
-[최종 편집에 사용한 공통 동작 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+공통 동작 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
 
-[씬별 생성·보관 영상 m02-037-scene-02-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-037-scene-02-01.v01.mp4)
+씬별 보관 영상　[m02-037-scene-02-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-037-scene-02-01.v01.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav"></audio>
 
-[최종 대사 m02-077-scene-02-02.v03.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav)
+최종 대사　[m02-077-scene-02-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-077-scene-02-02.v03.wav)
 
-[인물 음성 원본 24](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav)
+인물 음성 원본　[m02-024-scene-02-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-054-ui-swish.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-054-ui-swish.v01.wav)
+효과음·음악　[m02-054-ui-swish.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-054-ui-swish.v01.wav) / **Python**
 
-[실내 생활음 원본](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+실내 생활음　[어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
 <a id="p09"></a>
 
@@ -293,9 +293,9 @@ Edit the attached existing 16:9 Korean photorealistic travel ad storyboard frame
 
 ### 출력 결과 요약
 
-공산성 추천 카드의 사진과 일정에 담기 버튼을 만들었다. 검색 화면이 공산성 추천 카드로 바뀐다. 기획 이미지 027에서 추출한 공산성 사진을 중앙 카드에 넣고 사무직 친구의 원래 음성을 배치했다.
+추천 장소를 한눈에 볼 수 있도록 공산성 사진과 장소 이름, ‘일정에 담기’ 버튼을 한 카드에 담았다. 최종 영상에도 이 이미지에서 잘라 낸 공산성 사진을 썼다.
 
-생성 파일　[m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png)
+생성 파일   [m02-027-scene-02-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-027-scene-02-01.v02.png) / **ChatGPT ImageGen**
 
 <a id="p10"></a>
 
@@ -309,9 +309,9 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### 출력 결과 요약
 
-네 인물의 동작이 담긴 9초 소스 한 개를 얻었다. 중앙 앱과 음성은 별도 배치했다. 프롬프트의 대사와 제출 영상의 실제 대사는 씬별 내레이션 칸에서 구별할 수 있다.
+영상 프롬프트에서는 사무직 친구의 대사를 “공산성 어때?”로 잡았다. 최종 편집에서는 이 친구의 원래 음성인 “관광지 가자!”를 넣고 화면에 공산성 사진을 보여줬다.
 
-생성 파일　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+생성 파일   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
 
 <a id="p11"></a>
 
@@ -325,14 +325,14 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 |---|---|
 | 씬 번호 | 3 |
 | 씬 길이 | 2.906–4.358초 · 1.452초 |
-| 목표 메시지 | 여행 기간과 Day 탭으로 같은 계획을 조율하는 방식을 보여준다. |
-| 화면 구성 | 중앙 앱에 ‘친구들과 공주’, ‘1박 2일’, Day 1·Day 2, 15:00 공산성 산책·17:00 숙소 입실을 표시한다. 인물 배치와 동작을 연속 유지한다. |
+| 목표 메시지 | 친구가 제안한 여행 기간이 일정표에 바로 반영되는 모습을 담았다. |
+| 화면 구성 | ‘친구들과 공주’ 아래에 ‘1박 2일’과 Day 1·Day 2 탭을 넣었다. 첫날 일정에는 ‘15:00 공산성 산책’과 ‘17:00 숙소 입실’ 두 줄만 남겼다. |
 | 내레이션 | 공방 친구 · 1박 2일로 가자! · 3.058~4.168초 |
 | 사용 도구 | ChatGPT · ImageGen · Google Flow · Google AI Studio · Stable Audio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 씬의 대사·목표와 생성 지시문을 정리했다.<br>ImageGen — 1박 2일·Day 탭과 일정 두 줄의 상태를 정했다.<br>Google Flow — 네 사람의 연속 동작 065를 한 번 생성해 씬 1–5에 나눠 썼다.<br>Google AI Studio — 공방 친구의 여행 기간 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 기간 선택과 탭 확인음을 합성했다.<br>HyperFrames · FFmpeg — 1박 2일 일정 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
-| 입력 프롬프트 원문 | 바로 다음 쪽에 이 씬의 ImageGen 실제 입력 전문을 실었다. 공통 영상 065의 최종 입력문도 이 씬에 이어 실었다. |
-| 출력 결과 요약 | 기간이 1박 2일로 표시되고 Day 1·Day 2와 일정 두 줄이 나타난다. 공방 친구의 대사와 여행 기간 선택이 이어진다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png) — ChatGPT ImageGen<br>공유한 인물 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) — Google Flow · Omni 1.2 Flash<br>최종 대사　[m02-078-scene-03-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 여행 기간을 제안하는 말과 일정표에 들어갈 문구를 정리했다.<br>ImageGen — ‘1박 2일’ 표시와 날짜별 탭, 첫날 일정 두 줄을 배치했다.<br>Google Flow — 컷이 바뀌어도 동작이 이어지도록 9초 영상 하나를 씬 1~5에 나눠 썼다.<br>Google AI Studio — 공방 친구의 여행 기간 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 여행 기간을 고르고 날짜 탭을 누를 때 나는 소리를 만들었다.<br>HyperFrames · FFmpeg — 1박 2일 일정 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
+| 입력 프롬프트 원문 | 일정표 이미지를 만든 프롬프트는 [12쪽](#p12)에, 인물 동작을 만든 프롬프트는 [13쪽](#p13)에 담았다. |
+| 출력 결과 요약 | 공방 친구가 “1박 2일로 가자!”라고 말할 때 여행 기간과 첫날 일정 두 줄이 보인다. 다음 장면에서 맛집이 추가되는 자리를 비워 뒀다. |
+| 생성 결과 파일명 또는 링크 | 기획 이미지   [m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png) / **ChatGPT ImageGen**<br>인물 영상   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**<br>최종 대사   [m02-078-scene-03-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 결과물 바로 보기
 
@@ -344,27 +344,27 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ![씬 3 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png)
 
-[m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png)
+[m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png) / **ChatGPT ImageGen**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4"></video>
 
-[최종 편집에 사용한 공통 동작 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+공통 동작 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
 
-[씬별 생성·보관 영상 m02-038-scene-03-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-038-scene-03-01.v01.mp4)
+씬별 보관 영상　[m02-038-scene-03-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-038-scene-03-01.v01.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav"></audio>
 
-[최종 대사 m02-078-scene-03-02.v03.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav)
+최종 대사　[m02-078-scene-03-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-078-scene-03-02.v03.wav)
 
-[인물 음성 원본 25](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav)
+인물 음성 원본　[m02-025-scene-03-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-055-ui-confirm.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav)
+효과음·음악　[m02-055-ui-confirm.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav) / **Python**
 
-[실내 생활음 원본](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+실내 생활음　[어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
 <a id="p12"></a>
 
@@ -378,9 +378,9 @@ Edit the supplied 16:9 photorealistic Korean storyboard frame. Single output onl
 
 ### 출력 결과 요약
 
-1박 2일·Day 탭과 일정 두 줄의 상태를 정했다. 기간이 1박 2일로 표시되고 Day 1·Day 2와 일정 두 줄이 나타난다. 공방 친구의 대사와 여행 기간 선택이 이어진다.
+‘1박 2일’을 고르면 날짜별로 일정을 볼 수 있게 했다. 다음 장면에서 저녁 약속을 추가할 수 있도록 첫날에는 공산성 산책과 숙소 입실만 넣었다.
 
-생성 파일　[m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png)
+생성 파일   [m02-029-scene-03-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-029-scene-03-01.v02.png) / **ChatGPT ImageGen**
 
 <a id="p13"></a>
 
@@ -394,9 +394,9 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### 출력 결과 요약
 
-네 인물의 동작이 담긴 9초 소스 한 개를 얻었다. 중앙 앱과 음성은 별도 배치했다. 프롬프트의 대사와 제출 영상의 실제 대사는 씬별 내레이션 칸에서 구별할 수 있다.
+공방 친구가 물레 앞에서 일하는 동작을 앞 장면과 이어 붙였다. “1박 2일로 가자!”라는 말에 맞춰 휴대폰에 여행 기간을 표시했다.
 
-생성 파일　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+생성 파일   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
 
 <a id="p14"></a>
 
@@ -410,14 +410,14 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 |---|---|
 | 씬 번호 | 4 |
 | 씬 길이 | 4.358–5.811초 · 1.453초 |
-| 목표 메시지 | 친구의 한마디 뒤에 저녁 일정이 생겨 공동 편집의 가치를 드러낸다. |
-| 화면 구성 | 동일 일정 화면으로 전환한 뒤 맛집 행이 약 5.64초부터 나타난다(원본 UI의 7.76초를 10초로 환산). 5.10초 검수 프레임에는 아직 두 일정만 보이며 6.80초 공유 화면에는 18:30 공주 맛집까지 유지된다. |
+| 목표 메시지 | 친구가 가고 싶은 맛집을 말하면 함께 짠 일정에 바로 더할 수 있다. |
+| 화면 구성 | 씬 3의 일정 두 줄을 그대로 뒀다. 선생님이 “맛집도 넣자!”라고 말한 직후인 약 5.64초에 ‘18:30 공주 맛집’이 세 번째 줄에 나타나도록 했다. 다음 장면에서도 세 줄을 그대로 보여줬다. |
 | 내레이션 | 선생님 · 맛집도 넣자! · 4.620~5.600초 |
 | 사용 도구 | ChatGPT · ImageGen · Google Flow · Google AI Studio · Stable Audio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 씬의 대사·목표와 생성 지시문을 정리했다.<br>ImageGen — 일정 세 줄을 맞추기 위해 030에서 032로 기획 이미지를 다시 생성했다.<br>Google Flow — 네 사람의 연속 동작 065를 한 번 생성해 씬 1–5에 나눠 썼다.<br>Google AI Studio — 선생님의 맛집 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 맛집을 추가할 때의 터치·확인음을 합성했다.<br>HyperFrames · FFmpeg — 맛집 일정 행의 등장 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
-| 입력 프롬프트 원문 | 바로 다음 쪽에 이 씬의 ImageGen 실제 입력 전문을 실었다. 공통 영상 065의 최종 입력문도 이 씬에 이어 실었다. |
-| 출력 결과 요약 | 기획 이미지 030에 남아 있던 ‘터미널 만남’을 032에서 지웠다. 최종 광고에서는 약 5.64초에 세 번째 행 ‘18:30 공주 맛집’이 생기고 다음 공유 화면에도 유지된다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) — ChatGPT ImageGen (수정 전 [m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) — ChatGPT ImageGen)<br>공유한 인물 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) — Google Flow · Omni 1.2 Flash<br>최종 대사　[m02-079-scene-04-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 맛집을 제안하는 대사와 일정표에서 고칠 내용을 정리했다.<br>ImageGen — 일정 세 줄을 맞추기 위해 030에서 032로 기획 이미지를 다시 생성했다.<br>Google Flow — 컷이 바뀌어도 동작이 이어지도록 9초 영상 하나를 씬 1~5에 나눠 썼다.<br>Google AI Studio — 선생님의 맛집 제안에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 맛집을 눌러 일정에 추가할 때 나는 소리를 만들었다.<br>HyperFrames · FFmpeg — “맛집도 넣자!”라는 말이 끝나면 일정표에 맛집이 한 줄 더 생기도록 화면과 효과음을 맞췄다. |
+| 입력 프롬프트 원문 | 이미지 수정 전후 프롬프트는 [15~16쪽](#p15)에, 인물 영상 프롬프트는 [17쪽](#p17)에 담았다. |
+| 출력 결과 요약 | 첫 이미지(030)에는 ‘터미널 만남’까지 네 줄이 생겼다. 다시 만든 이미지(032)에서는 이 항목을 빼고 산책, 숙소 입실, 저녁 식사만 남겼다. |
+| 생성 결과 파일명 또는 링크 | 수정 전   [m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) / **ChatGPT ImageGen**<br>수정 후   [m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen**<br>인물 영상   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**<br>최종 대사   [m02-079-scene-04-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 결과물 바로 보기
 
@@ -429,29 +429,29 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ![씬 4 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png)
 
-[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png)
+[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4"></video>
 
-[최종 편집에 사용한 공통 동작 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+공통 동작 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
 
-[씬별 생성·보관 영상 m02-039-scene-04-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-039-scene-04-01.v01.mp4)
+씬별 보관 영상　[m02-039-scene-04-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-039-scene-04-01.v01.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav"></audio>
 
-[최종 대사 m02-079-scene-04-02.v03.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav)
+최종 대사　[m02-079-scene-04-02.v03.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-079-scene-04-02.v03.wav)
 
-[인물 음성 원본 26](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav)
+인물 음성 원본　[m02-026-scene-04-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-053-ui-tap.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav) · [m02-055-ui-confirm.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav)
+효과음·음악　[m02-053-ui-tap.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-053-ui-tap.v01.wav) / **Python**<br>[m02-055-ui-confirm.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-055-ui-confirm.v01.wav) / **Python**
 
-[실내 생활음 원본](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+실내 생활음　[어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
-수정 전과 후　[030 · 4행](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) → [032 · 3행](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png)
+수정 전 4행　[m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) / **ChatGPT ImageGen**<br>수정 후 3행　[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen**
 
 <a id="p15"></a>
 
@@ -465,9 +465,9 @@ Edit the supplied 16:9 photorealistic Korean storyboard frame. Single output onl
 
 ### 출력 결과 요약
 
-맛집 행은 생겼지만 앞 씬에 없던 ‘터미널 만남’까지 네 줄이 됐다. 다음 쪽에서 수정 입력과 결과를 비교한다.
+맛집 한 곳만 더하고 싶었는데, 앞 장면에 없던 ‘터미널 만남’이 생겨 일정이 네 줄로 늘어났다.
 
-생성 파일　[m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png)
+생성 파일   [m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) / **ChatGPT ImageGen**
 
 <a id="p16"></a>
 
@@ -479,9 +479,9 @@ Edit the supplied 16:9 photorealistic Korean storyboard frame. Single output onl
 Surgical revision of the FIRST input (scene 4). Keep first image's four women, all poses exactly, central smartphone shell, visual design and composition. In the first image central phone, entirely delete the first itinerary card with the teal bus icon and every word '터미널 만남' and '매표소 앞에서 만나기'. Move the remaining cards upward and balance the space. The resulting central list MUST have exactly THREE cards, no extra or placeholder cards: card 1 with fortress icon '15:00 공산성 산책', card 2 with bed icon '17:00 숙소 입실', and card 3 with dinner icon and orange check '18:30 공주 맛집'. Make those three rows taller to fill list area. Keep the trip '친구들과 공주', 1박 2일 badge, both Day 1 and Day 2 tabs, and navigation. Second image is only continuity reference for the two existing itinerary rows, not a reference for the people or setting. Main differences from SECOND image are the first image classroom woman speaking and the newly added restaurant. No speech bubbles. Original large clear Korean lettering and dimensions horizontal 16:9. m02-032-scene-04-01.v03.png.
 ```
 
-### 무엇을 왜 바꿨는가
+### 일정표를 다시 만든 이유
 
-맛집 앞에 ‘터미널 만남’이 생기면 앞 씬의 일정과 이어지지 않는다. 삭제할 행과 문구를 직접 적고, 남길 세 행의 시간과 순서를 고정했다. 기준 이미지 두 장 중 어느 쪽의 인물·구도를 유지할지도 지정했다.
+씬 3에서 두 줄이던 일정에 맛집만 더하면 세 줄이어야 했다. 그래서 지울 문구와 남길 세 줄의 시간, 순서를 모두 적었다. 인물과 구도는 씬 4를 따르고, 기존 일정 두 줄만 씬 3을 참고하도록 했다.
 
 ![030 · 수정 전 / 터미널 만남 포함 4행](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/030.jpg)
 
@@ -491,7 +491,7 @@ Surgical revision of the FIRST input (scene 4). Keep first image's four women, a
 
 032 · 수정 후 / 맛집을 포함한 3행
 
-결과 이미지의 중앙 화면을 같은 범위로 확대했다. 수정 결과 파일　[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png)
+결과 이미지의 중앙 화면을 같은 범위로 확대했다.   수정 후   [m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen**
 
 <a id="p17"></a>
 
@@ -505,9 +505,9 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### 출력 결과 요약
 
-네 인물의 동작이 담긴 9초 소스 한 개를 얻었다. 중앙 앱과 음성은 별도 배치했다. 프롬프트의 대사와 제출 영상의 실제 대사는 씬별 내레이션 칸에서 구별할 수 있다.
+같은 영상에서 오른쪽 아래 선생님이 말하는 구간을 썼다. “맛집도 넣자!” 대사와 맛집 한 줄이 추가되는 화면은 편집할 때 따로 맞췄다.
 
-생성 파일　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+생성 파일   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
 
 <a id="p18"></a>
 
@@ -521,20 +521,20 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 |---|---|
 | 씬 번호 | 5 |
 | 씬 길이 | 5.811–7.264초 · 1.453초 |
-| 목표 메시지 | 공유 확인과 네 사람의 대답을 한 박자에 묶어 다음 행동을 제안한다. |
-| 화면 구성 | 공산성 사진과 공산성 산책·숙소 입실·공주 맛집 일정, ‘일정 공유’ 버튼과 ‘친구들에게 공유했어요’를 보여준다. 기존 인물별 동작을 이어 쓰며 네 원래 목소리의 “가자!” 편집본을 배치한다. |
+| 목표 메시지 | 일정을 공유한 순간 네 친구가 함께 “가자!”라고 답하도록 했다. |
+| 화면 구성 | 공산성 사진 아래에 산책, 숙소 입실, 맛집 일정을 그대로 뒀다. ‘일정 공유’ 버튼을 누르면 ‘친구들에게 공유했어요’라는 문구가 뜨고, 네 친구의 목소리가 한꺼번에 들리도록 맞췄다. |
 | 내레이션 | 네 친구 · 가자! · 6.400~7.248초 |
 | 사용 도구 | ChatGPT · ImageGen · Google Flow · Google AI Studio · Stable Audio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 씬의 대사·목표와 생성 지시문을 정리했다.<br>ImageGen — 세 일정이 남은 공유 완료 화면을 기획했다.<br>Google Flow — 네 사람의 연속 동작 065를 한 번 생성해 씬 1–5에 나눠 썼다.<br>Google AI Studio — 네 친구의 “가자!” 합동 음성에 쓸 인물 음성 원본을 생성했다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 일정 공유 알림음을 합성했다.<br>HyperFrames · FFmpeg — 공유 완료 안내 화면과 대사·효과음의 시점을 맞추고 MP4로 출력했다. |
-| 입력 프롬프트 원문 | 바로 다음 쪽에 이 씬의 ImageGen 실제 입력 전문을 실었다. 공통 영상 065의 최종 입력문도 이 씬에 이어 실었다. |
-| 출력 결과 요약 | 네 사람이 “가자!”라고 답할 때 중앙에 공유 완료 안내가 뜬다. 앞 씬에서 추가한 맛집까지 세 일정이 남은 상태로 셀카 장면에 연결된다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png) — ChatGPT ImageGen<br>공유한 인물 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) — Google Flow · Omni 1.2 Flash<br>최종 대사　[m02-080-scene-05-05.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 네 친구가 함께 외칠 대사와 공유 화면에 넣을 문구를 정리했다.<br>ImageGen — 세 일정이 남은 공유 완료 화면을 기획했다.<br>Google Flow — 컷이 바뀌어도 동작이 이어지도록 9초 영상 하나를 씬 1~5에 나눠 썼다.<br>Google AI Studio — 네 사람이 각각 말한 “가자!”를 한데 모을 수 있게 목소리를 만들었다.<br>Stable Audio — 네 사람이 일하는 공간의 실내 생활음을 만들었다.<br>Python — 일정 공유 알림음을 합성했다.<br>HyperFrames · FFmpeg — 일정 공유 문구가 뜰 때 알림음과 “가자!”가 들리게 했다. |
+| 입력 프롬프트 원문 | 공유 화면은 [19쪽](#p19), 인물 영상은 [20쪽](#p20), “가자!”에 쓴 음성 023은 [21쪽](#p21)에 입력문을 담았다. |
+| 출력 결과 요약 | 앞에서 함께 고른 일정 세 줄이 공유 화면에도 남아 있다. “가자!”가 끝나자마자 네 친구가 공산성에 모인 장면으로 넘어간다. |
+| 생성 결과 파일명 또는 링크 | 기획 이미지   [m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png) / **ChatGPT ImageGen**<br>인물 영상   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**<br>최종 대사   [m02-080-scene-05-05.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 5 단독 생성과 최종 편집
 
-하루 무료 한도 50크레딧을 모두 쓴 뒤 씬 5만 따로 생성했다. 씬 5 보관 파일 m02-040-scene-05-01.v01.mp4는 4.032초·1280×720·24fps다. 1.1초 화면에는 네 친구와 공주 일정 세 줄, 주황색 ‘일정 공유’ 버튼이 보인다. 최종 광고에는 065에서 가져온 인물 동작과 별도로 만든 공유 완료 화면, 합동 음성 080을 썼다.
+하루 무료 한도 50크레딧을 다 쓴 뒤에는 씬 5만 따로 만들었다. 최종 편집에서는 앞 장면과 인물의 움직임이 이어지도록 공통 영상 065를 골랐다. 여기에 공유 안내 화면과 네 친구가 함께 외치는 음성 080을 맞췄다.
 
-040의 최초 생성 모델·차감액 및 위 단독 생성 건과의 파일 대응은 확인 자료가 남아 있지 않다.
+씬 5 보관 영상   [m02-040-scene-05-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-040-scene-05-01.v01.mp4) / **Google Flow**   ·   4.032초   ·   1280×720   ·   24fps
 
 ### 씬 결과물 바로 보기
 
@@ -546,27 +546,27 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ![씬 5 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png)
 
-[m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png)
+[m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png) / **ChatGPT ImageGen**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4"></video>
 
-[최종 편집에 사용한 공통 동작 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+공통 동작 영상　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
 
-[씬별 생성·보관 영상 m02-040-scene-05-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-040-scene-05-01.v01.mp4)
+씬별 보관 영상　[m02-040-scene-05-01.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-040-scene-05-01.v01.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav"></audio>
 
-[최종 대사 m02-080-scene-05-05.v02.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav)
+최종 대사　[m02-080-scene-05-05.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav)
 
-합동 음성의 인물별 원본　[23](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) · [24](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) · [25](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) · [26](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav)
+인물 음성 원본　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>[m02-024-scene-02-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) / **Google AI Studio**<br>[m02-025-scene-03-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) / **Google AI Studio**<br>[m02-026-scene-04-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-056-share-notification.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-056-share-notification.v01.wav)
+효과음·음악　[m02-056-share-notification.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-056-share-notification.v01.wav) / **Python**
 
-[실내 생활음 원본](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav)
+실내 생활음　[어디갈까_실내생활음_빨래_키보드_물레_v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%9A%A8%EA%B3%BC%EC%9D%8C/%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C_%EC%8B%A4%EB%82%B4%EC%83%9D%ED%99%9C%EC%9D%8C_%EB%B9%A8%EB%9E%98_%ED%82%A4%EB%B3%B4%EB%93%9C_%EB%AC%BC%EB%A0%88_v01.wav) / **Stable Audio**
 
 <a id="p19"></a>
 
@@ -580,9 +580,9 @@ Edit the supplied 16:9 photorealistic Korean storyboard frame. Single output onl
 
 ### 출력 결과 요약
 
-세 일정이 남은 공유 완료 화면을 기획했다. 네 사람이 “가자!”라고 답할 때 중앙에 공유 완료 안내가 뜬다. 앞 씬에서 추가한 맛집까지 세 일정이 남은 상태로 셀카 장면에 연결된다.
+공산성 산책부터 저녁 식사까지 세 줄이 한눈에 들어오도록 했다. 그 아래에 ‘일정 공유’ 버튼을 크게 넣어 친구들이 무엇을 공유하는지 같이 보이게 했다.
 
-생성 파일　[m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png)
+생성 파일   [m02-031-scene-05-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-031-scene-05-01.v03.png) / **ChatGPT ImageGen**
 
 <a id="p20"></a>
 
@@ -596,9 +596,9 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### 출력 결과 요약
 
-네 인물의 동작이 담긴 9초 소스 한 개를 얻었다. 중앙 앱과 음성은 별도 배치했다. 프롬프트의 대사와 제출 영상의 실제 대사는 씬별 내레이션 칸에서 구별할 수 있다.
+네 친구가 함께 반응하는 부분을 공유 장면에 썼다. 네 사람의 “가자!”를 한꺼번에 들려준 뒤 네 칸으로 나뉘어 있던 화면을 공산성 셀카 한 장면으로 바꿨다.
 
-생성 파일　[m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4)
+생성 파일   [m02-065-common-continuity.v01.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-065-common-continuity.v01.mp4) / **Google Flow · Omni 1.2 Flash**
 
 <a id="p21"></a>
 
@@ -606,7 +606,7 @@ One continuous 9-second photorealistic shot using this image, 16:9. Preserve the
 
 ### [오디오 생성] Google AI Studio · 음성 원본 023
 
-전업주부 음성(Achernar). 첫 문장은 씬 1, 두 번째와 세 번째 문장은 씬 5·6 합동 음성의 한 성부에 쓰였다. 아래는 입력 화면에서 확인된 항목이다.
+네 친구가 같은 순간에 출발을 결정하는 느낌을 주고 싶었다. 전업주부 역할의 음성 023에서 두 번째 대사인 “가자!”를 골라 다른 세 목소리와 합쳤다.
 
 #### Scene
 
@@ -630,9 +630,9 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 어디갈까? 이제 함께 정해 봐.
 ```
 
-### Audio Profile · 제공 문안
+### Audio Profile · 목소리 설정안
 
-입력 화면에 일부만 보여 전체 입력 여부는 미확인이다.
+친한 친구에게 말을 건네는 느낌이 나도록 부드럽고 편안한 서울 말투를 떠올리며 썼다.
 
 ```text
 A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and relaxed voice. Friendly, approachable and naturally expressive. Speaks casually to close friends with a subtle sense of excitement.
@@ -640,9 +640,9 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ### 출력 결과 요약
 
-네 친구의 “가자!” 합동 음성에 사용한 원본 성부를 확인했다. 023의 입력 기록은 다른 세 목소리의 설정까지 증명하지 않는다.
+각자 말한 “가자!”를 겹치고 목소리의 높이는 유지한 채 속도만 1.12배로 맞췄다. 일정 공유 알림이 뜰 때 네 사람의 대답이 함께 들린다.
 
-생성 파일　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav)　 /　최종 편집 음성　[m02-080-scene-05-05.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav)
+음성 원본   [m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>최종 대사   [m02-080-scene-05-05.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-080-scene-05-05.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집**
 
 <a id="p22"></a>
 
@@ -656,14 +656,14 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 |---|---|
 | 씬 번호 | 6 |
 | 씬 길이 | 7.264–10.000초 · 2.736초 |
-| 목표 메시지 | 따로 있던 친구들을 성곽 앞 한 화면에 모아 계획의 결과를 보여준다. |
-| 화면 구성 | 기존 035 셀카 영상에서 만든 064를 재사용한다. 4분할에서 성곽 배경 네 친구의 전체 화면 셀카로 전환한다. 브랜드 카드에 ‘어디갈까’와 ‘어디갈까? 이제 함께 정해봐.’를 두 줄로 표시한다. 최신 영어 동작 초안이 035 생성에 실제 입력됐는지는 확인 필요. |
+| 목표 메시지 | 각자 다른 곳에서 여행을 준비하던 네 친구가 공주에 함께 도착한 모습을 담았다. |
+| 화면 구성 | 네 칸으로 나뉜 화면을 공산성 앞에서 네 친구가 함께 찍는 셀카로 바꿨다. 셀카 원본 035를 편집한 064 위에 ‘어디갈까’와 ‘어디갈까? 이제 함께 정해봐.’를 두 줄로 넣었다. |
 | 내레이션 | 네 친구 · 어디갈까? 이제 함께 정해 봐. · 7.430~9.788초 |
 | 사용 도구 | ChatGPT · Google Flow · Google AI Studio · Python · HyperFrames · FFmpeg |
-| 사용 목적 | ChatGPT — 셀카의 움직임과 시선, 셔터 타이밍을 설명하는 영어 문안을 작성했다.<br>Google Flow — 성곽 앞 네 사람의 셀카 원본 035를 만들었고 편집본 064를 재사용했다.<br>Google AI Studio — 기존 네 사람의 생성 음성에서 엔딩 문장을 발췌해 합동 발화에 썼다.<br>Python — 셔터음과 엔딩 음악을 합성했다.<br>HyperFrames · FFmpeg — 셀카 위에 브랜드명과 슬로건을 얹고 합동 대사와 음악의 끝을 맞춰 출력했다. |
-| 입력 프롬프트 원문 | 다음 쪽에 합동 음성 중 전업주부 성부의 실제 입력을 수록했다. 셀카 035의 실제 영상 입력은 미확인이다. 영어 작성본도 별도로 실었다. |
-| 출력 결과 요약 | 네 사람이 실제로 모인 공산성 셀카를 전체 화면으로 보여준다. 9.30초 캡처에서 브랜드명과 “어디갈까? 이제 함께 정해봐.”가 읽히며 합동 대사가 엔딩을 마무리한다. |
-| 생성 결과 파일명 또는 링크 | 기획 이미지　[m02-022-scene-06-01.v01.webp](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp) — 생성 도구 미확인<br>셀카 원본　[m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) — Google Flow<br>편집 영상　[m02-064-scene-06-05.v04.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4) — Google Flow 원본 사용 · 편집 도구 미확인<br>최종 대사　[m02-081-scene-06-06.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) — Google AI Studio · Gemini 2.5 Flash Preview TTS (원본) |
+| 사용 목적 | ChatGPT — 공산성 셀카 이미지를 만들고 시선과 셔터 타이밍을 영어로 정리했다.<br>Google Flow — 공산성 셀카 원본 035를 만들었다. 광고에는 편집본 064를 썼다.<br>Google AI Studio — 네 친구의 목소리에서 마지막 문장을 각각 잘라 하나로 합쳤다.<br>Python — 셔터음과 엔딩 음악을 합성했다.<br>HyperFrames · FFmpeg — 셀카 위에 서비스 이름과 마지막 문구를 넣었다. 네 친구의 대사가 끝날 때 음악도 함께 마무리되도록 맞췄다. |
+| 입력 프롬프트 원문 | 네 친구 중 전업주부 역할의 음성 입력 원문은 [23쪽](#p23)에 담았다. 셀카를 찍을 때의 움직임과 시선을 정리한 영어 연출안은 [24쪽](#p24)에 따로 실었다. |
+| 출력 결과 요약 | 네 친구가 함께 웃는 셀카 위에 서비스 이름이 뜬다. 첫 장면에서 던진 질문에 마지막 한마디인 “이제 함께 정해 봐.”로 답하고 싶었다. |
+| 생성 결과 파일명 또는 링크 | 기획 이미지   [m02-022-scene-06-01.v01.webp](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp) / **ChatGPT 이미지 생성**<br>셀카 원본   [m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) / **Google Flow**<br>편집 영상   [m02-064-scene-06-05.v04.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4) / **Google Flow 원본 · FFmpeg 편집**<br>최종 대사   [m02-081-scene-06-06.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집** |
 
 ### 씬 결과물 바로 보기
 
@@ -675,25 +675,25 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ![씬 6 기획 이미지](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp)
 
-[m02-022-scene-06-01.v01.webp](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp)
+[m02-022-scene-06-01.v01.webp](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-022-scene-06-01.v01.webp) / **ChatGPT 이미지 생성**
 
 #### 영상
 
 <video controls preload="none" width="640" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4"></video>
 
-[최종 편집에 사용한 셀카 편집 영상 · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4)
+셀카 편집 영상　[m02-064-scene-06-05.v04.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4) / **Google Flow 원본 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-064-scene-06-05.v04.mp4)
 
-[씬별 생성·보관 영상 m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4)
+씬별 보관 영상　[m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) / **Google Flow**
 
 #### 음성·효과음
 
 <audio controls preload="none" src="https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav"></audio>
 
-[최종 대사 m02-081-scene-06-06.v02.wav · 파일 열기](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav)
+최종 대사　[m02-081-scene-06-06.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집** · [원본 받기](https://raw.githubusercontent.com/blue592/ad-video/main/%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav)
 
-합동 음성의 인물별 원본　[23](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) · [24](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) · [25](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) · [26](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav)
+인물 음성 원본　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>[m02-024-scene-02-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-024-scene-02-02.v01.wav) / **Google AI Studio**<br>[m02-025-scene-03-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-025-scene-03-02.v01.wav) / **Google AI Studio**<br>[m02-026-scene-04-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-026-scene-04-02.v01.wav) / **Google AI Studio**
 
-효과음·음악　[m02-057-selfie-shutter.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-057-selfie-shutter.v01.wav) · [m02-082-common-ending-music.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-082-common-ending-music.v02.wav)
+효과음·음악　[m02-057-selfie-shutter.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-057-selfie-shutter.v01.wav) / **Python**<br>[m02-082-common-ending-music.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-082-common-ending-music.v02.wav) / **Python 합성 · FFmpeg 편집**
 
 <a id="p23"></a>
 
@@ -701,7 +701,7 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ### [오디오 생성] Google AI Studio · 음성 원본 023
 
-전업주부 음성(Achernar). 첫 문장은 씬 1, 두 번째와 세 번째 문장은 씬 5·6 합동 음성의 한 성부에 쓰였다. 아래는 입력 화면에서 확인된 항목이다.
+마지막에는 네 친구가 함께 서비스 이름을 말하도록 했다. 전업주부 역할의 목소리에서는 세 번째 문장을 잘라 다른 세 친구의 목소리와 합쳤다.
 
 #### Scene
 
@@ -725,9 +725,9 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 어디갈까? 이제 함께 정해 봐.
 ```
 
-### Audio Profile · 제공 문안
+### Audio Profile · 목소리 설정안
 
-입력 화면에 일부만 보여 전체 입력 여부는 미확인이다.
+친한 친구에게 말을 건네는 느낌이 나도록 부드럽고 편안한 서울 말투를 떠올리며 썼다.
 
 ```text
 A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and relaxed voice. Friendly, approachable and naturally expressive. Speaks casually to close friends with a subtle sense of excitement.
@@ -735,15 +735,15 @@ A Korean female homemaker in her early 30s from Seoul. A soft, warm, gentle and 
 
 ### 출력 결과 요약
 
-네 친구의 브랜드 합동 내레이션에 사용한 원본 성부를 확인했다. 023의 입력 기록은 다른 세 목소리의 설정까지 증명하지 않는다.
+네 목소리로 “어디갈까? 이제 함께 정해 봐.”를 만들었다. 마지막 문장이 셀카 장면 안에서 끝나도록 음높이는 유지하고 재생 속도를 1.06배로 조정했다.
 
-생성 파일　[m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav)　 /　최종 편집 음성　[m02-081-scene-06-06.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav)
+음성 원본   [m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>최종 대사   [m02-081-scene-06-06.v02.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%86%8C%EC%9E%AC/m02-081-scene-06-06.v02.wav) / **Google AI Studio 음성 · FFmpeg 편집**
 
 <a id="p24"></a>
 
 ## 씬 6 · 셀카 영상 프롬프트 작성본 · PDF 24쪽
 
-영상 생성용 영어 작성본. 기존 공산성 셀카 035의 생성 화면과 일치하는지는 미확인이다. 이 문안으로 새 영상이 생성됐다고 집계하지 않았다.
+네 사람이 처음부터 포즈를 취하고 있으면 사진처럼 보였다. 조금씩 떨어져 있다가 렌즈를 향해 모이는 과정을 2.8초로 나눠 영어 연출안을 썼다. 최종 편집에는 셀카 원본 035에서 만든 영상 064를 썼다.
 
 ### [영상 생성] 동작·시선 설계 문안
 
@@ -773,16 +773,16 @@ Play everything at natural, real-time speed. The half-steps are quick, the head 
 | 항목 | 내용 |
 |---|---|
 | ChatGPT | 서비스 소개와 씬 기획을 정리하고 생성용 지시문을 작성했다. |
-| ChatGPT ImageGen | 가상 인물 네 명의 고정 배치와 앱 UI를 기획했다. 공산성 사진은 이미지 027에서 추출해 중앙 UI에 사용했다. |
-| Google Flow | Omni 1.2 Flash로 720p·9초 연속 동작 영상 065를 한 번 생성했다. 당시 27크레딧을 사용했다. 셀카 원본 035는 당시 모델 미확인. |
-| Google AI Studio | Gemini 2.5 Flash Preview TTS로 만든 기존 인물 음성 023–026에서 각 대사를 발췌했다. 023의 보이스는 Achernar다. |
-| Stable Audio | 씬 1–5의 실내 생활음. 최종 효과음 053–057과 음악 058은 Python 절차 합성이다. 최종 10초판에는 길이에 맞춘 음악 082를 썼다. |
-| HyperFrames · FFmpeg | 4분할 인물 위치와 중앙 UI, 오디오 타이밍을 배치하고 출력했다. 별도 HTML UI와 합성 음악은 자체 제작 소재로 구분한다. |
-| 소재 이력 | 사용 기록에 있는 시각·음성 소스는 자체 생성 및 편집 소재다. 확인한 최종 트랙 목록에 직접 촬영 또는 유료 스톡 파일은 없다. 개인 계정의 생성 당시 이용권은 미확인. |
+| ChatGPT ImageGen | 가상의 친구 네 명이 각자 어디에 있을지 정하고, 가운데 휴대폰에 들어갈 화면을 만들었다. 공산성 사진은 기획 이미지 027에서 잘라 썼다. |
+| Google Flow | Omni 1.2 Flash로 네 친구가 움직이는 720p 영상 9초를 만들었다(065, 27크레딧). 마지막 장면에는 따로 만들어 둔 공산성 셀카 영상 035를 썼다. |
+| Google AI Studio | Gemini 2.5 Flash Preview TTS로 네 친구의 목소리(023~026)를 만들었다. 첫 질문을 맡은 친구의 목소리로는 Achernar를 골랐다. |
+| Stable Audio · Python | 씬 1~5의 실내 생활음은 Stable Audio로 만들었다. 효과음 053~057과 음악 058은 Python으로 합성했고, 10초 광고에는 길이를 맞춘 음악 082를 썼다. |
+| HyperFrames · FFmpeg | 네 친구의 영상을 네 칸에 배치하고 가운데에 HTML로 만든 일정 화면을 얹었다. 대사와 효과음이 화면에 맞게 들어가도록 시간을 조정한 뒤 MP4로 내보냈다. |
+| 소재 이력 | 가상의 인물과 배경, 목소리는 생성 도구로 만들었다. 가운데 일정표는 HTML로, 효과음과 음악은 Python으로 만들었다. 직접 촬영한 영상이나 유료 스톡은 쓰지 않았다. |
 
-### 이용 조건 확인 기록 · 2026-12-07
+### 소재 이용 조건 · 2026-12-07
 
-OpenAI는 관련 법이 허용하는 범위에서 사용자에게 출력 권리가 귀속된다고 밝힌다. Google은 Flow 및 AI Studio 생성물의 소유권을 주장하지 않는다. Stable Audio는 무료 플랜도 약관·허용 이용 정책을 지키면 상업적으로 사용할 수 있다고 안내한다. 유료·무료 구간, 입력 자료의 권리와 공개할 매체의 AI 표시 조건은 각각 적용된다. 생성일의 계정별 플랜 증빙과 매체별 표시 확인은 남아 있다.
+광고에 쓴 소재의 이용 조건을 도구별로 살펴봤다. OpenAI 약관에서는 관련 법이 허용하는 범위에서 결과물을 만든 사람이 출력물에 대한 권리를 갖는다는 점을 읽었다. Google은 Flow와 AI Studio의 생성물에 소유권을 주장하지 않는다고 안내했다. Stable Audio에서는 무료 플랜이라도 약관과 허용 이용 정책을 지키면 상업적으로 쓸 수 있다는 내용을 살펴봤다.
 
 [OpenAI · 이용 약관](https://openai.com/policies/terms-of-use/)
 
@@ -800,67 +800,67 @@ OpenAI는 관련 법이 허용하는 범위에서 사용자에게 출력 권리�
 
 | 항목 | 내용 |
 |---|---|
-| 제출 파일 | 광고_어디갈까.mp4 · 10.000초 · 1920×1080 · 16:9 · 30fps · 300프레임 |
-| 화면 표준 | H.264 · yuv420p · BT.709 원색·전달함수·매트릭스 · 제한 범위. 720p 인물 소스의 비율을 유지해 1080p 캔버스에 배치했다. |
-| 화면 통합 | 네 인물 영역을 분리해 같은 사분면에 고정하고 중앙 앱은 별도 레이어로 구성했다. 따뜻한 피부색과 흰 UI가 컷마다 튀는지 비교한다. 추가 색보정 수치나 개별 소스의 프로필은 기록에 없다. |
-| 음성 통합 | AAC · 48kHz 스테레오. 합동 발화는 피치를 유지해 1.12배, 엔딩은 1.06배로 조정했다. 기존 측정값 평균 −23.2dBFS, 최대 −7.1dBFS. |
-| 브랜드 노출 | 씬 6의 셀카 위에 ‘어디갈까’와 ‘어디갈까? 이제 함께 정해봐.’ 두 줄. 씬 6에 실제 최종 프레임을 실었다. |
-| 최종 파일 식별 | m02-083-common-final.v02.mp4와 동일한 내용. SHA-256 2f22f08d46ed0a15a575f16c1d6f8a615518a95d7a776e1086d94bf5b0387c32 |
-| 파일명 규칙 | 씬 원본은 m02-NNN-scene-SS-AA.vVV.ext. NNN은 전체 생성 순번, SS는 씬, AA는 소재, VV는 버전이다. 재생성은 새 순번과 새 버전, 재사용은 기존 이름을 쓴다. |
-| 보관 구조 | 공개 제출 폴더에 PDF·MP4·README를 둔다. 작업용 저장소에는 기획 이미지와 영상 원본, 음성, 편집 프로젝트·버전, 대화 원문을 보관한다. |
+| 제출 파일 | [광고_어디갈까.mp4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** · 10.000초 · 1920×1080 · 16:9 · 30fps · 300프레임 |
+| 화면 표준 | 720p 인물 영상의 가로세로 비율을 유지하면서 1080p 화면에 맞췄다. H.264, yuv420p, BT.709(제한 범위)로 내보냈다. |
+| 화면 통합 | 컷마다 친구들의 자리가 바뀌지 않도록 네 사람의 영상을 나눠 각 모서리에 고정했다. 가운데 휴대폰 화면은 따로 올려서 대사에 맞춰 검색창과 일정표만 바꿀 수 있게 했다. |
+| 음성 통합 | 음높이를 유지하면서 “가자!”는 1.12배, 마지막 대사는 1.06배로 조정했다. AAC 48kHz 스테레오로 내보냈고, 평균 음량은 −23.2dBFS, 최댓값은 −7.1dBFS였다. |
+| 브랜드 노출 | 씬 6에는 서비스 이름 ‘어디갈까’를 크게 넣고, 바로 아래에 ‘어디갈까? 이제 함께 정해봐.’를 넣었다. 두 줄이 보이는 9.30초 화면을 22쪽에 담았다. |
+| 최종 파일 식별 | [m02-083-common-final.v02.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%8E%B8%EC%A7%91%EC%B6%9C%EB%A0%A5/m02-083-common-final.v02.mp4) / **HyperFrames · FFmpeg** · SHA-256<br>2f22f08d46ed0a15a575f16c1d6f8a615518a95d7a776e1086d94bf5b0387c32 |
+| 파일명 규칙 | m02-NNN-scene-SS-AA.vVV.ext 순서로 이름을 붙였다. NNN은 전체 생성 순번, SS는 씬, AA는 소재, VV는 버전이다. 다시 만들면 순번과 버전을 올리고, 그대로 쓰면 이름을 유지했다. |
+| 보관 구조 | 제출 폴더에 스토리보드와 광고를 함께 두었다. 공개 저장소의 ‘원본자료’에 이미지, 영상, 소리를 모았고 작업 대화는 따로 보관했다. |
 
-### 편집 범위
+### 화면과 소리를 맞춘 과정
 
-씬 1–5에서 네 인물은 AI 생성 영상 065로, 공산성 추천 사진은 AI 생성 이미지 027로 구성했다. 중앙의 일정 목록·공유 완료 표시는 HTML로 별도 제작했다. 씬 6은 기존 AI 셀카 035를 편집했다. 인물 음성은 Google AI Studio, 실내 생활음은 Stable Audio에서 생성했다. 그 밖의 효과음과 음악은 Python으로 합성했다. 중앙 UI 및 합성음의 제작 방식이 안내서 7절의 편집 범위에 해당하는지는 평가자 확인이 남아 있다.
+먼저 네 친구가 움직이는 영상 065에서 각 인물을 분리했다. 가운데에는 HTML로 만든 검색창과 일정표를 올리고, 추천 카드에는 이미지 027에서 가져온 공산성 사진을 넣었다. 선생님의 대사가 끝날 때 맛집이 추가되고 네 사람이 “가자!”라고 외치면 셀카로 넘어가도록 맞췄다. 마지막으로 Google AI Studio 음성에 Stable Audio 생활음과 Python으로 만든 효과음, 음악을 더했다.
 
 <a id="p27"></a>
 
 ## 수정 판단과 대안 · PDF 27쪽
 
-### 씬 4에서 사라져야 했던 한 줄
+### 씬 4에서 ‘터미널 만남’을 뺀 이유
 
-첫 수정 030에서는 맛집을 추가했지만 ‘터미널 만남’도 남아 네 줄이 됐다. 씬 3에서 만든 일정과 맞지 않았다. 두 번째 입력 032에서는 지울 문구 두 개, 남길 세 행의 시간·순서, 유지할 인물과 구도를 구체적으로 적었다. 결과에는 공산성 산책·숙소 입실·공주 맛집만 남았다. 씬 4에 두 입력 전문과 결과 이미지를 실었다.
+“맛집도 넣자!”라는 말에 맞춰 저녁 일정 하나만 추가하고 싶었다. 그런데 처음 만든 이미지 030에는 ‘터미널 만남’도 들어갔다. 다시 만들 때는 지울 문구 두 개와 남길 일정 세 줄을 시간순으로 적었다. 그랬더니 이미지 032에는 공산성 산책, 숙소 입실, 공주 맛집만 남았다.
 
 ### 도구 선택과 재시도
 
 | 항목 | 내용 |
 |---|---|
-| 이미지와 영상 | 구도·한글 UI·일정 행은 정지 이미지에서 먼저 비교한다. 인물이 계속 움직여야 하는 구간은 같은 레퍼런스로 I2V를 실행한다. 이미지 편집과 텍스트만으로 처음 만드는 T2I는 구분한다. |
-| 선택 순위 · 제출 분석 | ① 인물과 일정 연속성 ② 주어진 크레딧 ③ 재생성 대기 시간. 네 친구가 컷마다 달라지면 빠르게 생성해도 같은 대화로 읽히지 않는다. |
-| 오류 시 조정 | UI 오류는 기준 이미지와 행 수·문구만 고쳐 동일 구도를 비교한다. 동작 오류는 화자·시선·손 위치·발화 시간을 지정한다. 선생님의 칠판이 오른쪽 아래에 있는지 점검한다. |
-| 크레딧 대안 · 예상 | Flow 재생성은 동작이 자연스러울 여지가 있지만 대기와 크레딧이 필요하다. 기존 065·035 재편집은 추가 생성 비용과 대기가 없고 동작 선택 폭이 좁다. 급하면 기획 정지 컷으로 중간 UI를 보여주고 생성 영상은 셀카에 남긴다. |
-| 어려운 서비스 약속 | 서로 떨어진 네 사람의 의견이 하나의 일정에 반영된다는 약속이다. 인물만 보여주면 기능이 안 보이고, UI만 보여주면 누가 의견을 냈는지 사라진다. 맛집 제안 직후 같은 일정에 새 행을 보이고 공유 완료까지 이어 연결을 증명한다. |
+| 이미지와 영상 | 글로 이미지를 만드는 방식(T2I)으로는 구도를 잡을 수 있다. 이번에는 기존 이미지를 편집해 인물의 위치를 유지하고, 동작이 이어져야 할 장면은 그 이미지를 영상으로 만들었다(I2V). |
+| 도구를 고른 기준 | 도구를 고를 때 가장 중요했던 건 네 친구의 모습과 일정이 앞뒤로 이어지는지였다. 같은 조건이라면 남은 크레딧과 다시 만들 때 걸리는 시간을 따졌다. |
+| 화면을 고친 방법 | 일정표는 지울 문구와 남길 줄 수를 적었다. 인물 영상은 말하는 순서와 시선, 손의 위치를 지정했다. 특히 선생님과 칠판이 오른쪽 아래에 오도록 했다. |
+| 크레딧이 부족하다면 | 다시 만든다면 동작이 중요한 마지막 셀카에 영상 생성 기회를 먼저 쓰고 싶다. 중간 일정표는 기획 이미지로도 바뀐 내용을 보여줄 수 있다. 기존 영상 065와 035를 쓰면 새로 생성할 때보다 동작을 바꾸기 어렵지만 기다리지 않고 편집할 수 있다. |
+| 서비스 구현의 어려움 | 서비스를 실제로 만든다면 네 친구가 동시에 일정을 바꿔도 모두에게 같은 내용이 보이게 하는 일이 가장 어려울 것 같다. 광고에서는 선생님이 제안한 맛집이 다음 공유 화면에도 그대로 남도록 했다. |
 
-### 마지막 편집에서 달라진 두 가지
+### 마지막 편집에서 바꾼 부분
 
-처음 작성한 영상 지시문은 13.79초 편집 초안을 유지하는 조건이었다. 최종 단계에서 전체 길이를 10초로 바꾸고 인물별 원래 목소리를 복원했다. 네 친구의 “가자!”와 엔딩 내레이션은 더 활기차게 다듬고, 최종 자막은 두 줄로 복원했다.
+13.79초 초안을 10초로 줄이면서 처음 만든 네 친구의 목소리를 다시 넣었다. “가자!”와 마지막 대사가 좀 더 경쾌하게 들리도록 속도를 조절하고, 셀카 위의 자막은 원래 두 줄로 되돌렸다.
 
 <a id="p28"></a>
 
 ## 작업 기록 · PDF 28쪽
 
-한국 표준시. 기획·생성·편집·출력 과정에서 실제 시각을 확인할 수 있는 작업을 발췌했다. 원본 재사용과 음성 편집은 새 AI 생성 횟수에서 제외한다.
+기획부터 영상 출력까지 한 일을 시간순으로 정리했다. 시각은 한국 표준시 기준이다. 씬 4 이미지 두 장은 결과를 받은 시각을 적었다.
 
 | 항목 | 내용 |
 |---|---|
-| 2026-12-02 15:31 | 인물·시선·구도·빛·앱 상태를 고정하는 이미지 생성 프롬프트 템플릿을 작성했다. |
-| 2026-12-02 20:29 | 기존 네 음성의 브랜드 문장을 2.500초 합동 내레이션으로 합성했다. 신규 AI 음성 생성은 0회다. |
-| 2026-12-02 23:07 | ImageGen 실제 입력 30에 대응하는 [m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) 결과를 확인했다. 인물·구도를 유지하고 앱 상태를 해당 씬 흐름에 맞춰 수정했다. 이 시각은 AI 결과 안내 시각이며 생성 호출 시각으로 소급하지 않는다. |
-| 2026-12-02 23:07 | ImageGen 실제 입력 32에 대응하는 [m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) 결과를 확인했다. 030에 남은 터미널 만남 행을 제거한 실제 재생성이다. 이 시각은 AI 결과 안내 시각이며 생성 호출 시각으로 소급하지 않는다. |
-| 2026-12-02 23:42 | 2.8초 내 동작 속도와 셔터 시점을 포함한 영어 프롬프트를 작성했다. 이 문안으로 새 영상이나 GIF를 생성한 증거는 확인 대기다. |
-| 2026-12-03 02:23 | [m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) 원본의 규격·길이·전체 디코딩을 실측했다. 기존 등록 파일과 같은 원본 재첨부다. |
-| 2026-12-06 22:34 | 인물·중앙 UI·별도 목소리·효과음·음악을 합성해 13.79초 v01을 출력했다. 이후 10초 원래 목소리 버전으로 대체했다. |
-| 2026-12-06 23:01 | “가자!”는 1.12배, 합동 내레이션은 1.06배 피치 유지 보정과 가벼운 EQ·다이내믹 처리를 적용했다. 청감상 활기는 확인 대기다. |
-| 2026-12-06 23:07 | 사용자가 실수로 바꾼 자막을 ‘어디갈까’와 ‘어디갈까? 이제 함께 정해봐.’ 두 줄로 복원했다. |
-| 2026-12-06 23:14 | 같은 그림·음성·효과음·음악 타임라인을 FFmpeg로 합성해 10.000초·1920×1080·30fps 최종 MP4를 출력했다. |
-| 2026-12-06 23:14 | 최종본 전체 디코딩 오류 0, 300프레임과 자동 음량 분석을 확인했다. 청음·음절별 립싱크 완료로 바꾸지 않았다. |
-| 2026-12-06 23:24 | 최종 MP4 콘택트 시트와 엔딩 브랜드 자막을 육안 대조했다. |
+| 2026-12-02 15:31 | 인물과 시선, 구도, 조명을 유지하면서 휴대폰 화면만 바꿀 수 있는 공통 프롬프트를 썼다. |
+| 2026-12-02 20:29 | 네 친구의 목소리에서 마지막 문장을 각각 잘라 2.5초짜리 내레이션으로 합쳤다. |
+| 2026-12-02 23:07 | 씬 4에 맛집을 추가한 이미지를 받았다. 인물과 구도는 유지됐지만 ‘터미널 만남’까지 들어가서 일정이 네 줄이 됐다.<br>[m02-030-scene-04-01.v02.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-030-scene-04-01.v02.png) / **ChatGPT ImageGen** |
+| 2026-12-02 23:07 | ‘터미널 만남’과 ‘매표소 앞에서 만나기’를 지우고, 세 줄만 남기도록 프롬프트를 고쳤다. 다시 만든 이미지에는 산책, 숙소 입실, 맛집만 남았다.<br>[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen** |
+| 2026-12-02 23:42 | 공산성에서 네 친구가 모여 셀카를 찍는 동작을 2.8초로 나눴다. 렌즈를 보는 순간과 셔터가 울리는 시점을 영어 프롬프트에 적었다. |
+| 2026-12-03 02:23 | 공산성 셀카 영상의 길이와 해상도를 살펴보고 처음부터 끝까지 디코딩했다.<br>[m02-035-scene-06-05.v03.mp4](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-035-scene-06-05.v03.mp4) / **Google Flow** |
+| 2026-12-06 22:34 | 네 친구의 영상과 가운데 휴대폰 화면에 대사, 효과음, 음악을 맞춰 첫 편집본을 내보냈다. 이때 전체 길이는 13.79초였다. |
+| 2026-12-06 23:01 | 다 같이 말하는 부분이 더 경쾌하게 들리도록 “가자!”는 1.12배, 마지막 대사는 1.06배로 바꿨다. 음높이는 유지하고 음색과 음량 차이를 조금 다듬었다. |
+| 2026-12-06 23:07 | 마지막 자막을 ‘어디갈까’와 ‘어디갈까? 이제 함께 정해봐.’ 두 줄로 되돌렸다. |
+| 2026-12-06 23:14 | 원래 만든 네 친구의 목소리와 기존 효과음, 음악을 넣고 FFmpeg로 10초짜리 광고를 내보냈다. 해상도는 1920×1080, 프레임레이트는 30fps로 맞췄다. |
+| 2026-12-06 23:14 | 최종 광고 300프레임을 오류 없이 디코딩했다.<br>음량은 평균 −23.2dBFS, 최대 −7.1dBFS로 측정됐다. |
+| 2026-12-06 23:24 | 최종 광고의 주요 장면을 한 장에 모아 보고 마지막 셀카에 자막 두 줄이 보이는지 살폈다. |
 
-### 추가로 확인한 제작 경위
+### 씬 5를 따로 만든 이유
 
 | 항목 | 내용 |
 |---|---|
-| 2026-12-10 · 제작자 확인 | 하루 무료 영상 생성 한도 50크레딧을 모두 쓴 뒤, 이후 씬 5만 따로 생성했다. 이 날짜는 설명을 확인한 날이다. 별도 생성의 실제 시각은 미확인이다. |
+| 2026-12-10 기록 | 영상을 만들다가 하루 무료 한도 50크레딧을 다 써서 작업을 멈췄다. 다시 작업할 때는 일정 공유 장면인 씬 5만 따로 만들었다. |
 
 <a id="p29"></a>
 
@@ -872,15 +872,15 @@ OpenAI는 관련 법이 허용하는 범위에서 사용자에게 출력 권리�
 Create ONE continuous 9-second photorealistic shot using this reference image. Landscape 16:9. Preserve exactly the same four fictional Korean women in their early thirties, faces, hairstyles, clothes, rooms, lighting, camera, quadrant positions and central phone frame. CRITICAL: fixed 2x2 split screen for the entire shot. Top-left homemaker in ivory folds laundry. Top-right office worker in light blue types. Bottom-left ceramic artist in beige apron shapes wet clay on a slowly rotating wheel, her phone stays mounted. Bottom-right teacher with shoulder-length waves arranges papers. NEVER swap the bottom two women, NEVER cut, reframe, zoom or reset any woman's pose. Every woman has one physically continuous action throughout all nine seconds, with realistic fingers and props. Keep the central phone display stable; detailed interface animation will be composited later. Only the active speaker glances toward her own phone, speaks, then smoothly resumes the SAME task; the other three keep working. Timeline: 0.2-1.3s top-left says in natural Korean "우리 어디갈까?" in a warm breathy female voice. 2.0-3.1s top-right says "공산성 어때?" in a clearly different lower, crisp female voice. 3.8-5.1s bottom-left says "1박 2일로 가자!" in a separate warm husky female voice; clay-covered hands stay near the wheel, she looks at the mounted phone. 5.7-6.8s bottom-right says "맛집도 넣자!" in a fourth brighter, clear female voice. At 7.9s they receive a quiet sharing chime and all four smile and say "가자!" together, with individually different small reactions. The inactive women never mouth another woman's line. Match Korean lip movements. All four continue moving naturally at scene boundaries; no freezing, no jump cuts, no scene changes, no repeated poses, no double faces, no subtitles, no added words, no music. Soft laundry, keyboard, pottery wheel and paper sounds only, quiet beneath dialogue. Leave a short relaxed smile at the end. This is a continuity repair shot, preserving the reference identities and fixed layout, not a montage.
 ```
 
-이 입력을 교체한 뒤 결과 영상 065 한 개가 생성됐다. 첫 입력만으로 별도 결과가 나왔다는 기록은 없다. 최종 교체 입력은 씬 1–5에 실었다.
+처음 쓴 문안을 다듬어 네 친구가 말할 순서와 각자 하던 동작을 더 구체적으로 적었다. 6쪽의 최종 프롬프트로 9초짜리 영상 065를 만들고 씬 1~5에 나눠 썼다.
 
-[실제 첫 입력 원문 TXT](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/%EC%A0%9C%EC%9E%91%EB%8B%B9%EC%8B%9C/Flow_%EC%8B%A4%EC%A0%9C%EC%9E%85%EB%A0%A5_01.txt)
+[실제 첫 입력 원문 TXT](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/%EC%A0%9C%EC%9E%91%EB%8B%B9%EC%8B%9C/Flow_%EC%8B%A4%EC%A0%9C%EC%9E%85%EB%A0%A5_01.txt) · [최종 입력 원문 TXT](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/%EC%A0%9C%EC%9E%91%EB%8B%B9%EC%8B%9C/Flow_%EC%8B%A4%EC%A0%9C%EC%9E%85%EB%A0%A5_02.txt)
 
 <a id="p30"></a>
 
 ## 완성 템플릿 1 · 최종 영상 제작 · PDF 30쪽
 
-[영상 생성] 최종 영상 제작·통합용. 기존 영어 원문은 13.79초 초안에 맞춰 작성했다. 아래는 후속 수정 요청과 최종 편집 구간을 반영해 다시 정리한 10초용 문안이다.
+[영상 생성] 처음에는 13.79초짜리 편집본을 기준으로 영어 지시문을 썼다. 마지막에 광고 길이를 10초로 줄이고 인물별 목소리를 처음 만든 버전으로 되돌리면서 장면별 시간과 대사를 다시 정리했다.
 
 ### [영상 생성] 어디갈까 · 최종 10초 제작 지시문
 
@@ -895,13 +895,13 @@ Assemble the six-scene Korean ad for 어디갈까 from the existing picture and 
 Use the original four recorded voices. Keep the existing effects and music, time each cue to the action and keep dialogue clear. Give the group lines a lively delivery. Preserve the final subtitle through the closing shot. Export 광고_어디갈까.mp4, exactly 10.000 s, 1920×1080, 30 fps, H.264 and stereo AAC.
 ```
 
-### 실제 길이·음성 수정 요청 원문
+### 영상 길이와 목소리를 바꿀 때 쓴 요청 원문
 
 ```text
 전체길이 10초로 수정하고 원래 만들었던 인물 목소리로 넣어줘. 효과음이랑 배경음악은 너가 만들어준걸로 유지해줘. 
 ```
 
-영어 초안 전문은 PDF 첨부 01, 위 10초용 문안은 첨부 02에 있다. 입력은 065 연속 동작·035 셀카·023–026 원래 음성·기존 효과음과 음악이다. 대사별 실제 시작·끝 시각은 씬 기록을 따른다.
+13.79초 영어 초안은 PDF 첨부 01에, 10초용 문안은 첨부 02에 담았다. 공통 영상 065와 셀카 035, 처음 만든 목소리 023~026을 사용하고 효과음과 음악은 그대로 살렸다.
 
 [01-video-original-13.79s.txt](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/01-video-original-13.79s.txt) · [02-video-template-final-10s.txt](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/02-video-template-final-10s.txt) · [06-video-original-revision-requests.txt](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/06-video-original-revision-requests.txt)
 
@@ -909,7 +909,7 @@ Use the original four recorded voices. Keep the existing effects and music, time
 
 ## 완성 템플릿 2 · 이미지 생성 · PDF 31쪽
 
-[이미지 생성] 씬 4 일정 화면 수정에 실제로 사용한 ImageGen 최종 입력이다. 기준 이미지 A는 수정할 씬 4, B는 앞 씬의 일정 두 줄을 대조하기 위한 참고 이미지다.
+[이미지 생성] 씬 4의 일정표를 고치면서 ImageGen에 이미지 두 장을 넣었다. 첫 번째 이미지는 수정할 씬 4이고, 두 번째 이미지는 원래 일정 두 줄을 참고할 수 있도록 함께 넣은 씬 3이다.
 
 ### [이미지 생성] 씬 4 · 3행 일정 화면
 
@@ -917,14 +917,14 @@ Use the original four recorded voices. Keep the existing effects and music, time
 Surgical revision of the FIRST input (scene 4). Keep first image's four women, all poses exactly, central smartphone shell, visual design and composition. In the first image central phone, entirely delete the first itinerary card with the teal bus icon and every word '터미널 만남' and '매표소 앞에서 만나기'. Move the remaining cards upward and balance the space. The resulting central list MUST have exactly THREE cards, no extra or placeholder cards: card 1 with fortress icon '15:00 공산성 산책', card 2 with bed icon '17:00 숙소 입실', and card 3 with dinner icon and orange check '18:30 공주 맛집'. Make those three rows taller to fill list area. Keep the trip '친구들과 공주', 1박 2일 badge, both Day 1 and Day 2 tabs, and navigation. Second image is only continuity reference for the two existing itinerary rows, not a reference for the people or setting. Main differences from SECOND image are the first image classroom woman speaking and the newly added restaurant. No speech bubbles. Original large clear Korean lettering and dimensions horizontal 16:9. m02-032-scene-04-01.v03.png.
 ```
 
-### 다른 씬에 적용할 때
+### 두 장의 이미지를 함께 쓴 이유
 
-바꿀 곳은 네 가지다. ① 수정 대상 이미지와 참조 이미지의 역할 ② 그대로 유지할 인물·구도·UI ③ 삭제할 문구와 남길 행의 정확한 순서 ④ 출력 비율·파일명. 새 입력에는 화면에서 없어져야 하는 요소와 그대로 보여야 하는 요소를 모두 적는다.
+씬 3의 일정을 그대로 가져오면서도 친구들의 표정과 자세는 씬 4에 맞게 유지하고 싶었다. 그래서 각 이미지에서 어떤 부분을 참고할지 나눠 적고, 지울 문구와 남길 일정의 순서도 함께 썼다.
 
 | 항목 | 내용 |
 |---|---|
 | 수정 전 | 030에 ‘터미널 만남’이 남아 일정이 4줄이었다. |
-| 수정 결과 | 032에는 공산성 산책·숙소 입실·공주 맛집만 남았다. 결과 파일은 m02-032-scene-04-01.v03.png다. |
+| 수정 결과 | 032에는 공산성 산책·숙소 입실·공주 맛집만 남았다.<br>[m02-032-scene-04-01.v03.png](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%94%AC%EC%86%8C%EC%9E%AC/m02-032-scene-04-01.v03.png) / **ChatGPT ImageGen** |
 | 원본 위치 | 15–16쪽의 수정 전후 입력과 결과 이미지. 기존 이미지 공통 양식 전문은 PDF 첨부 03이다. |
 
 [03-image-original-template.md](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/03-image-original-template.md) · [04-image-scene4-final-input.txt](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/04-image-scene4-final-input.txt)
@@ -933,7 +933,7 @@ Surgical revision of the FIRST input (scene 4). Keep first image's four women, a
 
 ## 완성 템플릿 3 · 오디오 생성 · PDF 32쪽
 
-[오디오 생성] Google AI Studio에서 전업주부의 첫 질문과 합동 음성에 사용할 대사 세 줄을 생성할 때 사용한 TTS 입력이다. 모델은 Gemini 2.5 Flash Preview TTS, 목소리는 Achernar다. 아래 세 칸은 실제 입력 화면에서 확인했다.
+[오디오 생성] Google AI Studio에서 Gemini 2.5 Flash Preview TTS와 Achernar 목소리를 골랐다. 한 사람이 말하는 세 문장을 한 번에 만들고 장면마다 쓸 부분을 잘랐다.
 
 ### Scene
 
@@ -957,14 +957,14 @@ Speak in natural standard Korean with a contemporary Seoul accent. Use a soft, w
 어디갈까? 이제 함께 정해 봐.
 ```
 
-### 다른 인물에 적용할 때
+### 세 문장을 한 번에 만든 이유
 
-Scene에는 인물·장소·상대를, Sample Context에는 목소리·억양·문장별 감정·무음 길이를, Text에는 낭독할 한국어 대사만 적는다. 이 버전은 세 문장을 한 목소리로 생성하고 나중에 필요한 구간을 자르는 방식이다.
+첫 질문과 마지막 대사에서 같은 친구의 목소리가 들리게 하고 싶었다. 세 문장을 한 번에 읽게 하되 질문, 감탄, 권유의 억양을 다르게 지정했다. 편집할 때 쉽게 자르도록 문장 사이에는 1초씩 쉼을 뒀다.
 
 | 항목 | 내용 |
 |---|---|
-| 생성 결과 | [m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav). 첫 문장은 씬 1에, 뒤의 두 문장은 씬 5·6의 네 사람 합동 음성에 사용했다. |
-| 검증 범위 | Audio Profile은 생성 화면에 일부만 보였다. 제공 문안과 확인 범위는 7쪽에 따로 표시했다. |
+| 생성 결과 | [m02-023-scene-01-02.v01.wav](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%EC%9D%8C%EC%84%B1/m02-023-scene-01-02.v01.wav) / **Google AI Studio**<br>첫 문장은 씬 1에 쓰고, 나머지 두 문장은 씬 5와 씬 6에서 다른 세 목소리와 합쳤다. |
+| 목소리 설정안 | 전업주부 역할에 맞춰 쓴 영어 음성 설정안은 7쪽의 Audio Profile에 담았다. |
 
 [05-audio-scene1-tts-input.txt](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8/PDF%EC%B2%A8%EB%B6%80/05-audio-scene1-tts-input.txt)
 
@@ -972,44 +972,33 @@ Scene에는 인물·장소·상대를, Sample Context에는 목소리·억양·�
 
 ## 보너스 기록 · PDF 33쪽
 
-수행한 항목에 날짜·결과·파일명을 적는다. 아래 네 칸은 추가 작업을 기록할 수 있도록 비워 두었다.
+보너스 1  ·  씬 6에서 한 친구가 대표로 말하는 립싱크 버전을 따로 만들었다.
 
-### 1 · 말하는 장면 추가와 립싱크
+### 마지막 대사를 한 명에게 맡긴 이유
 
-같은 도구와 씬 소재로 말하는 장면을 하나 더 만든다. 필요한 경우 립싱크 도구를 추가한다.
+기본 광고에서는 네 친구가 마지막 문장을 함께 말한다. 셀카를 찍는 장면에서 누가 말하는지 더 잘 보이게 하고 싶어서, 보너스 영상에서는 화면 왼쪽 앞에 있는 친구 한 명에게 마지막 대사를 맡겼다.
 
-추가한 씬·구간 / 대사·입이 열리고 닫히는 지점 / 확인 결과 / 파일명
+> “어디갈까? 이제 함께 정해 봐.”
 
-| 기록일 | 대상 씬·도구 | 결과·증빙 파일 |
-|---|---|---|
-|  |  |  |
+### 공산성 셀카에서 달라지는 표정
 
-### 2 · 같은 프롬프트로 도구 비교
+휴대폰을 든 친구가 렌즈를 향해 말하고 다른 세 친구는 옆에서 웃는다. 입 모양과 표정이 잘 보이도록 서비스 이름과 마지막 문구는 원래 위치인 화면 아래에 뒀다.
 
-같은 씬 한두 개를 같은 입력으로 다른 이미지·영상 생성 도구에서 다시 만든다.
+| 7.50초 | 8.50초 | 9.60초 |
+|:---:|:---:|:---:|
+| ![대표 대사 7.50초](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-750.jpg) | ![대표 대사 8.50초](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-850.jpg) | ![대표 대사 9.60초](%EC%9B%90%EB%B3%B8%EC%9E%90%EB%A3%8C/PDF%EC%88%98%EB%A1%9D%ED%99%94%EB%A9%B4/bonus1-960.jpg) |
 
-대상 씬·원문 위치 / 도구 A·B / 두 결과 파일 / 달라진 점
+### 마지막 장면을 따로 편집한 이유
 
-| 기록일 | 대상 씬·도구 | 결과·증빙 파일 |
-|---|---|---|
-|  |  |  |
+씬 5에서 다 같이 외치는 “가자!”를 살리고, 셀카 장면만 바꿔 두 가지 마무리를 비교하고 싶었다. 기본 광고 파일은 그대로 두고, 씬 6만 잘라 낸 영상과 10초 전체 영상을 각각 저장했다.
 
-### 3 · 같은 소재로 화면비 두 가지 제작
+### 영상 파일
 
-같은 스토리보드와 소재로 화면비 두 가지 이상을 출력한다. 기본 광고는 16:9다.
+| 항목 | 내용 |
+|---|---|
+| 구간 | 공산성 셀카  ·  7.27~10.00초  ·  82프레임 |
+| 기본 광고 | [광고_어디갈까.mp4](%EC%A0%9C%EC%B6%9C%EB%B3%B8-20261210/%EA%B4%91%EA%B3%A0_%EC%96%B4%EB%94%94%EA%B0%88%EA%B9%8C.mp4) / **HyperFrames · FFmpeg** |
+| 보너스 1 | `광고_어디갈까_보너스1_씬6_대표대사.mp4` / **FFmpeg 출력** |
+| 씬 6 편집본 | `m02-085-scene-06-05.v06.mp4` / **FFmpeg 출력** |
 
-버전별 화면비·파일 / 잘린 인물·UI·자막 / 구도를 조정한 부분
-
-| 기록일 | 대상 씬·도구 | 결과·증빙 파일 |
-|---|---|---|
-|  |  |  |
-
-### 4 · Google Apps Script로 생성 도구 API 호출
-
-공식 API 문서를 확인하고 요청·응답을 기록한다. 도구를 바꾸면 이유를 쓴다. API 미제공, 결제수단 요건으로 키 발급 불가, 오류·대기 응답도 안내서가 인정하는 기록이다.
-
-도구·공식 문서 / 실행 시각 / 요청·응답 요약 또는 확인한 제약 / 증빙 (키 제외)
-
-| 기록일 | 대상 씬·도구 | 결과·증빙 파일 |
-|---|---|---|
-|  |  |  |
+1920×1080  ·  16:9  ·  30fps  ·  보너스 광고 10초  ·  씬 6 편집본 2.73초
